@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.31.1 (2026-12-06)
+- "Reset history" on banks and cards now keeps your latest transaction in the list, so you can see where you left off.
+
 ## 0.31.0 (2026-12-06)
 - Credit cards get "Reset history" under Edit card, like banks: the amount owed becomes the starting balance, the list starts empty, and the old charges and payments stay in an archive you can view.
 
