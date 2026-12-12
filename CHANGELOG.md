@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.32.0 (2026-12-12)
+- Everything fits on narrow phones, with nothing running off the right edge.
+- Settings shows whether your phone is keeping the app’s saved data, and lists recent problems.
+
 ## 0.31.1 (2026-12-06)
 - "Reset history" on banks and cards now keeps your latest transaction in the list, so you can see where you left off.
 
