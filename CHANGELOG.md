@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.34.1 (2026-12-15)
+- On the Budget tab, entry rows show plain amounts with no $ (subscription and debt rows now match the rest), and the Paycheck card shows $ on every amount, including the boxes you type in.
+
 ## 0.34.0 (2026-12-15)
 - "Delete category", "Delete card" and the other delete links now line up with the fields above them.
 - Quick add can put an expense straight into Needs, Wants or Savings without a tag. It shows on the Budget tab as a paid line in that group.
