@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.35.0 (2026-12-15)
+- To move a row on a phone, press and hold its dots for a moment before dragging. Scrolling past the dots no longer moves things by accident.
+
 ## 0.34.2 (2026-12-15)
 - Saved paychecks match the Budget tab: entry rows (items, extra income, deductions, transactions) show plain amounts, while the Paycheck card, headers and totals keep the $.
 
