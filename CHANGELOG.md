@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.34.0 (2026-12-15)
+- "Delete category", "Delete card" and the other delete links now line up with the fields above them.
+- Quick add can put an expense straight into Needs, Wants or Savings without a tag. It shows on the Budget tab as a paid line in that group.
+
+## 0.33.1 (2026-12-15)
+- On narrow phones, the amounts in a category's item list show in full again instead of being cut off, and the "Counts as" box lines up with Name and Budget.
+
 ## 0.33.0 (2026-12-13)
 - When two devices change your data before they sync, the newer change still wins, but the other one is no longer lost: it is kept on the device as a spare copy you can put back from Settings (Restore it). Restoring keeps what it replaced, so it can be undone.
 - A phone whose clock runs slow no longer loses its newest changes to another device.

@@ -75,6 +75,8 @@ button{background:linear-gradient(135deg,var(--pc),var(--pc2));color:#fff;border
 button.g,button.x,nav button,.seg button,.gear,.dots button,.pctop>button,#toast button,.warn .row button{box-shadow:none}
 button:is(:active,.prs){transform:scale(.93);filter:brightness(.95);transition-duration:.08s}
 button.g{background:none;color:var(--mu);padding:8px 10px;font-weight:600}button.x{background:none;color:var(--neg);padding:8px 8px;font-weight:600}
+/* Text delete buttons (Delete category, Delete card...) pull back by their padding so the words line up with the labels above */
+button.xt{margin-left:-8px}
 button.bd{border:1px solid var(--bd);color:var(--tx)}
 .seg{display:flex;gap:6px}.seg button{flex:1;background:var(--card);color:var(--tx);border:1px solid var(--bd)}
 .seg.qm button{border-radius:999px;padding:9px 6px}.seg.qm button.on{background:linear-gradient(135deg,var(--pc),var(--pc2));border-color:transparent;color:#fff;box-shadow:0 6px 14px -6px color-mix(in srgb,var(--pc) 70%,transparent)}
@@ -199,8 +201,8 @@ body.dragmode{user-select:none;-webkit-user-select:none;cursor:grabbing}
 /* Narrow phones (2026-12-12): card columns shrink to fit a 320 px wide screen; the title keeps clear of the gear */
 .view,#peek>.view{grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr))}
 @media(max-width:380px){.top .tt{padding:0 56px 0 8px}}
-@media(max-width:380px){.row input[type=number]{flex:0 1 auto;min-width:0}}
-</style></head><body><header class="top"><span class="tt"><svg class="logo" viewBox="0 0 32 32" width="26" height="26" aria-hidden="true"><circle cx="16" cy="16" r="15" fill="#00a83a"/><circle cx="16" cy="16" r="12.2" fill="#dcf8e5"/><circle cx="16" cy="16" r="10.6" fill="#2fd36b"/><path d="M16 6v20M6 16h20M8.6 8.6l14.8 14.8M23.4 8.6 8.6 23.4" stroke="#dcf8e5" stroke-width="1.7" stroke-linecap="round"/><circle cx="16" cy="16" r="2.2" fill="#dcf8e5"/></svg><span><span class="jz">Big Minty</span> Finances <span class="ver">v0.33.0</span></span></span><button id="gear" class="gear" aria-label="Settings" data-a="gear"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.820l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.830-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg></button></header><div class="vclip"><main id="app" class="view"></main></div><nav id="nav"></nav><div id="toast" role="status" aria-live="polite"></div><div id="dlg" hidden></div>
+@media(max-width:380px){.row:not(.ed) input[type=number]{flex:0 1 auto;min-width:0}} /* item rows keep the amount full width; their text field gives way instead */
+</style></head><body><header class="top"><span class="tt"><svg class="logo" viewBox="0 0 32 32" width="26" height="26" aria-hidden="true"><circle cx="16" cy="16" r="15" fill="#00a83a"/><circle cx="16" cy="16" r="12.2" fill="#dcf8e5"/><circle cx="16" cy="16" r="10.6" fill="#2fd36b"/><path d="M16 6v20M6 16h20M8.6 8.6l14.8 14.8M23.4 8.6 8.6 23.4" stroke="#dcf8e5" stroke-width="1.7" stroke-linecap="round"/><circle cx="16" cy="16" r="2.2" fill="#dcf8e5"/></svg><span><span class="jz">Big Minty</span> Finances <span class="ver">v0.34.0</span></span></span><button id="gear" class="gear" aria-label="Settings" data-a="gear"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.820l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.830-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg></button></header><div class="vclip"><main id="app" class="view"></main></div><nav id="nav"></nav><div id="toast" role="status" aria-live="polite"></div><div id="dlg" hidden></div>
 <script src="feedback.js"></script>
 <script src="sync.js"></script>
 <script src="guard.js"></script>
@@ -386,7 +388,7 @@ function nv(v){const n=+v;return v===''||v==null||isNaN(n)?v:Number.isInteger(n)
 function mv(v){const n=+v;return v===''||v==null||isNaN(n)?v:n.toFixed(2)}
 const C=p=>`<input type="checkbox" ${get(p)?'checked':''} data-p="${p}" data-t="b">`;
 const ICX='<svg class="ic" viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M4 4l8 8M12 4l-8 8" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>',ICK='<svg class="ic" viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M3 8.5l3.2 3L13 4.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>',ARR=up=>`<svg class="ic" viewBox="0 0 12 12" width="11" height="11" aria-hidden="true"><path d="${up?'M6 2l4.5 7h-9z':'M6 10L1.5 3h9z'}" fill="currentColor"/></svg>`;
-const X=(p,i,label=ICX)=>`<button class="x" data-a="del" data-p="${p}" data-i="${i}"${label==ICX?' aria-label="Delete"':''}>${label}</button>`;
+const X=(p,i,label=ICX)=>`<button class="x${label==ICX?'':' xt'}" data-a="del" data-p="${p}" data-i="${i}"${label==ICX?' aria-label="Delete"':''}>${label}</button>`;
 const DH=`<span class="dh" title="Drag to reorder"><svg viewBox="0 0 10 16" width="10" height="16" aria-hidden="true"><g fill="currentColor"><circle cx="2.5" cy="3" r="1.5"/><circle cx="7.5" cy="3" r="1.5"/><circle cx="2.5" cy="8" r="1.5"/><circle cx="7.5" cy="8" r="1.5"/><circle cx="2.5" cy="13" r="1.5"/><circle cx="7.5" cy="13" r="1.5"/></g></svg></span>`;
 const opts=(list,sel)=>list.map((k,i)=>`<option value="${i}" ${sel==i?'selected':''}>${esc(k.n)}</option>`).join('');
 const lines=a=>a.map(([n,v,x])=>`<div class="ln"><span>${esc(n)}</span><b class="${x||''}">${v}</b></div>`).join('');
@@ -483,9 +485,10 @@ function vBudget(){
  return SEG()+subWarn()+h+`<p class="mu">Checked = already paid</p>`}
 
 // ---- Add ----
-function qaCat(){const cats=S.checks[K].cats;
- if(!cats.length)return `<div class="card"><h3><span>Add</span></h3><p class="mu">This paycheck has no categories yet. Add one in Tags.</p></div>`;
- return `<div class="card"><h3><span>Add</span><span class="mu">${$$(sum(cats,spent))} of ${$$(sum(cats,k=>num(k.b)))} spent</span></h3><div class="row"><select id="qc" data-a="qc">${opts(cats,QC)}</select></div>${txForm('q','What was it?')}<button data-a="addQ">Add expense</button>${flash()}</div>`}
+// Quick-add expense form. The picker lists the tags, then Needs / Wants / Savings with no tag (values -1, -2, -3), which add a paid line to that group on the Budget tab
+function qaCat(){const cats=S.checks[K].cats;if(!cats.length&&QC>=0)QC=-2;
+ const gs=`<optgroup label="No tag">${G.map((g,j)=>`<option value="${-j-1}" ${QC==-j-1?'selected':''}>${g} (no tag)</option>`).join('')}</optgroup>`;
+ return `<div class="card"><h3><span>Add</span>${cats.length?`<span class="mu">${$$(sum(cats,spent))} of ${$$(sum(cats,k=>num(k.b)))} spent</span>`:''}</h3><div class="row"><select id="qc" data-a="qc">${cats.length?`<optgroup label="Tags">${opts(cats,QC)}</optgroup>`:''}${gs}</select></div>${txForm('q','What was it?')}<button data-a="addQ">Add expense</button>${flash()}</div>`}
 function qaCC(){
  if(!S.cards.length)return `<div class="card"><h3><span>Credit card</span></h3><p class="mu">No credit cards yet. Add one in the Debt tab.</p></div>`;
  if(QK>=S.cards.length)QK=0;const c=S.cards[QK];
@@ -504,7 +507,7 @@ function vCats(){const cats=S.checks[K].cats,p='checks.'+K+'.cats';
  return SEG()+qaCat()+cats.map((k,i)=>{const sp=spent(k),rem=k.b-sp,pc=k.b?Math.min(100,sp/k.b*100):0,kp=`${p}.${i}`,lb=t=>`<span class="mu" style="width:70px">${t}</span>`;
   return `<details class="card" ${O[K+'-'+i]?'open':''} data-o="${K}-${i}"><summary><h3><span>${esc(k.n)}</span><span>${N(rem,cl(rem))} <span class="mu">left</span></span></h3><div class="bar"><i style="width:${pc}%;background:${rem<0?'var(--neg)':'var(--ac)'}"></i></div><div class="mu">${$$(sp)} of ${$$(k.b)} · ${k.tx.length} item${k.tx.length==1?'':'s'}</div></summary>
   <div class="row" style="margin-top:8px">${lb('Name')}${I(kp+'.n')}</div><div class="row">${lb('Budget')}${I(kp+'.b','number')}</div>
-  <div class="row"><span class="mu">Counts as</span><select data-p="${kp}.g" data-t="s">${['',...G].map(g=>`<option value="${g}" ${k.g==g?'selected':''}>${g||'Not in paycheck budget'}</option>`).join('')}</select></div>`
+  <div class="row">${lb('Counts as')}<select data-p="${kp}.g" data-t="s">${['',...G].map(g=>`<option value="${g}" ${k.g==g?'selected':''}>${g||'Not in paycheck budget'}</option>`).join('')}</select></div>`
   +k.tx.map((t,j)=>txRow(kp+'.tx',j,1)).join('')+X(p,i,'Delete category')+`</details>`}).join('')
  +`<button data-a="addCat">+ Add category</button>`}
 
@@ -695,7 +698,9 @@ const ACT={
  // new transactions
  addX:()=>addTx('x',ck().extraTx,{then:()=>XO=0}),
  addQI:()=>addTx('qi',ck().extraTx,{fl:x=>'Added '+$$(x.a)+' extra income'}),
- addQ:()=>{const i=+document.getElementById('qc').value,k=ck().cats[i];addTx('q',k.tx,{fl:x=>'Added '+$$(x.a)+' to '+k.n,then:()=>{O[K+'-'+i]=1;QC=i}})},
+ addQ:()=>{const i=+document.getElementById('qc').value,k=ck().cats[i];
+  if(i<0){const g=G[-i-1],L=[];addTx('q',L,{fl:x=>'Added '+$$(x.a)+' to '+g,then:()=>{ck().items.push({g,n:L[0].t||'Quick add',a:L[0].a,paid:true});QC=i}});return}
+  addTx('q',k.tx,{fl:x=>'Added '+$$(x.a)+' to '+k.n,then:()=>{O[K+'-'+i]=1;QC=i}})},
  addQK:d=>{const c=S.cards[QK],s=+d.s;addTx('qk',c.tx,{sign:s,t:s<0?'Payment':'',fl:x=>(s<0?'Paid '+$$(-x.a)+' toward ':'Charged '+$$(x.a)+' to ')+c.n})},
  addCT:d=>{const i=+d.i,s=+d.s;addTx('cc'+i,S.cards[i].tx,{sign:s,t:s<0?'Payment':'',then:()=>O['cc'+i]=1})},
  // quick add selectors

@@ -1,0 +1,4 @@
+# Decisions
+
+2026-12-13 Decided: "Not in paycheck budget" items do not count toward the Budget left tile. "No they should not, leave it as is". Those items are outside the paycheck plan on purpose, so counting them would make the tile wrong.
+2026-12-15 Decided: quick add offers Needs / Wants / Savings with no tag; picking one adds a paid budget line to that group (name from "What was it?"), not a hidden catch-all tag or separate spending data. Chosen option: "Budget line, paid". It reuses the existing item model.
