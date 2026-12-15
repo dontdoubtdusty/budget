@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.34.2 (2026-12-15)
+- Saved paychecks match the Budget tab: entry rows (items, extra income, deductions, transactions) show plain amounts, while the Paycheck card, headers and totals keep the $.
+
 ## 0.34.1 (2026-12-15)
 - On the Budget tab, entry rows show plain amounts with no $ (subscription and debt rows now match the rest), and the Paycheck card shows $ on every amount, including the boxes you type in.
 
