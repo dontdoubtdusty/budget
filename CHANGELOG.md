@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.35.1 (2026-12-17)
+- In a saved paycheck, the Still to pay list shows plain amounts with no $, like the other entry rows.
+
 ## 0.35.0 (2026-12-15)
 - To move a row on a phone, press and hold its dots for a moment before dragging. Scrolling past the dots no longer moves things by accident.
 
