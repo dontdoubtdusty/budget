@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.36.0 (2026-12-20)
+- Big Minty keeps its green and lines up with the Big apps rainbow: the background is a soft green, the wordmark stays all green, and tabs, paychecks, cards, charts and tags use the shared Big apps colors.
+- Ticked boxes are graphite, the same "done" color in every Big app. Money left stays green.
+
 ## 0.35.1 (2026-12-17)
 - In a saved paycheck, the Still to pay list shows plain amounts with no $, like the other entry rows.
 

@@ -8,16 +8,19 @@
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" type="image/png" href="icon-192.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<meta name="theme-color" content="#fff6ee" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#170f1c" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f2fbf5" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111b17" media="(prefers-color-scheme: dark)">
 <meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Big Minty"><meta name="apple-mobile-web-app-status-bar-style" content="default">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@500;600;700;800&display=swap" rel="stylesheet">
 <style>
 /* ===== Theme ===== */
-:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);color-scheme:light;--bg:#fff6ee;--card:#fff;--fld:#fff0e5;--tx:#2b1a2e;--mu:#8a7088;--ac:#17a65a;--bd:#f4e1d4;--neg:#e8295b;--wn:#f08c00;--pc:#ff6a2b;--pc2:#ff3d71;--brand:#00c244;--gl:10%;--tst:#2b1a2e;--sh:0 1px 2px rgba(90,30,60,.05),0 10px 24px -14px rgba(90,30,60,.22);--fast:.16s;--fd:'Fredoka','Nunito',system-ui,sans-serif;--bounce:cubic-bezier(.34,1.56,.64,1)}
-:root[data-theme="dark"]{color-scheme:dark;--bg:#170f1c;--card:#231829;--fld:#2e2136;--tx:#fbeef6;--mu:#b59bb6;--ac:#3ddc84;--bd:#3a2a44;--neg:#ff5c85;--wn:#ffb020;--sh:0 10px 24px -16px rgba(0,0,0,.7);--gl:20%;--tst:#3b2a44}
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);color-scheme:light;--bg:#f2fbf5;--card:#fff;--fld:#e6f6eb;--tx:#0d281a;--mu:#507361;--ac:#007e2c;--bd:#d4f0de;--neg:#e8295b;--wn:#f08c00;--pc:#ac570d;--pc2:#ca2c37;--brand:#007e2c;--gl:10%;--tst:#0d281a;--sh:0 1px 2px rgba(10,70,35,.05),0 10px 24px -14px rgba(10,70,35,.22);--fast:.16s;--fd:'Fredoka','Nunito',system-ui,sans-serif;--bounce:cubic-bezier(.34,1.56,.64,1)}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#111b17;--card:#1a2623;--fld:#23322d;--tx:#f0faf3;--mu:#7fa391;--ac:#2fd36b;--bd:#2a3e38;--neg:#ff5c85;--wn:#ffb020;--brand:#2fd36b;--sh:0 10px 24px -16px rgba(0,0,0,.7);--gl:20%;--tst:#2a3e38}
+/* Big apps palette block: copied whole from claude/kit/mobile/big-apps-colors.md in the GitHub root */
+:root{--hR:#ca2c37;--hO:#ac570d;--hY:#7a5a00;--hG:#007e2c;--hB:#1d68d3;--hV:#7b2ff0;--sR:#ff6b6b;--sO:#ffa24a;--sY:#ffd43b;--sG:#2fd36b;--sB:#4a9bff;--sV:#a66bff;--dn:#3d4651}
+:root[data-theme="dark"]{--dn:#c9d1da}
 :root[data-theme="dark"] .card{box-shadow:inset 0 1px 0 rgba(255,255,255,.05),var(--sh)}:root[data-theme="dark"] .bp div,:root[data-theme="dark"] .ssum .stot div{background:color-mix(in srgb,var(--pc) 14%,var(--card))}
 
 /* ===== Base ===== */
@@ -46,8 +49,8 @@ summary{cursor:pointer;list-style:none}summary::-webkit-details-marker{display:n
 @media(max-width:520px){.g2{grid-template-columns:minmax(0,1fr);gap:16px}.g2>*+*{border-top:1px solid var(--bd);padding-top:14px}}
 .cur{position:relative;flex:none;display:flex}.row .cur input[type=number]{padding-left:18px}.cur::before{content:'$';position:absolute;left:8px;top:50%;transform:translateY(-50%);color:var(--mu);pointer-events:none}
 .ro{flex:1;padding:7px 8px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.ro.a{flex:none;width:90px;text-align:right}
-.tag{flex:none;font-size:10px;font-weight:800;letter-spacing:.4px;color:#8b3ff0;background:color-mix(in srgb,#8b3ff0 14%,transparent);border-radius:99px;padding:3px 8px}
-.tag.debt{color:#e8295b;background:color-mix(in srgb,#e8295b 14%,transparent)}.tag.sub{color:#00a597;background:color-mix(in srgb,#00b3a4 16%,transparent)}
+.tag{flex:none;font-size:10px;font-weight:800;letter-spacing:.4px;color:#7b2ff0;background:color-mix(in srgb,#7b2ff0 14%,transparent);border-radius:99px;padding:3px 8px}
+.tag.debt{color:#e8295b;background:color-mix(in srgb,#e8295b 14%,transparent)}.tag.sub{color:#1d68d3;background:color-mix(in srgb,#1f6fe0 14%,transparent)}
 .bar{height:8px;background:var(--fld);border-radius:99px;overflow:hidden}.bar i{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,var(--pc),var(--pc2));transition:width .35s cubic-bezier(.2,.8,.2,1)}
 .bang{display:inline-flex;align-items:center;justify-content:center;width:18px;height:18px;margin-right:6px;border-radius:50%;background:var(--wn);color:#fff;font-weight:800;font-size:12px;line-height:1}
 
@@ -68,8 +71,8 @@ textarea{height:140px;font:12px ui-monospace,monospace}
 .it>.tag,.it>button.x{width:46px;flex:none;box-sizing:border-box;text-align:center;justify-content:center;padding-left:0;padding-right:0}.ed .ro{padding:7px 6px}.ed input[type=text],.ed input[type=number]{padding-left:6px;padding-right:6px}.ed button.x{padding:8px 4px}.ed{gap:6px}
 /* Checkboxes with a little pop when ticked */
 input[type=checkbox]{-webkit-appearance:none;appearance:none;width:24px;height:24px;flex:none;margin:0;border:2px solid color-mix(in srgb,var(--mu) 45%,transparent);border-radius:8px;background:var(--card);display:inline-grid;place-content:center;cursor:pointer;transition:background var(--fast),border-color var(--fast)}
-input[type=checkbox]::after{content:"";width:6px;height:11px;margin-top:-3px;border:solid #fff;border-width:0 2.5px 2.5px 0;transform:rotate(45deg) scale(0);transition:transform .22s cubic-bezier(.34,1.56,.64,1)}
-input[type=checkbox]:checked{background:linear-gradient(135deg,var(--pc),var(--pc2));border-color:transparent}input[type=checkbox]:checked::after{transform:rotate(45deg) scale(1)}
+input[type=checkbox]::after{content:"";width:6px;height:11px;margin-top:-3px;border:solid var(--card);border-width:0 2.5px 2.5px 0;transform:rotate(45deg) scale(0);transition:transform .22s cubic-bezier(.34,1.56,.64,1)}
+input[type=checkbox]:checked{background:var(--dn);border-color:transparent}input[type=checkbox]:checked::after{transform:rotate(45deg) scale(1)}
 input[type=checkbox].pop{animation:pop .3s cubic-bezier(.34,1.56,.64,1)}@keyframes pop{40%{transform:scale(1.22)}}
 .ed:has(>input[type=checkbox]:checked)>:is(.ro,input[type=text],input[type=number]){opacity:.5;text-decoration:line-through}.ed:has(>input[type=checkbox]:checked)>.tag{opacity:.5}
 button{background:linear-gradient(135deg,var(--pc),var(--pc2));color:#fff;border:0;border-radius:14px;padding:10px 16px;font:inherit;font-weight:800;cursor:pointer;box-shadow:0 6px 14px -6px color-mix(in srgb,var(--pc) 70%,transparent);transition:transform .25s var(--bounce),filter .1s,background var(--fast)}
@@ -87,23 +90,23 @@ button.bd{border:1px solid var(--bd);color:var(--tx)}
 /* ===== Header & bottom nav ===== */
 .top{display:flex;align-items:center;justify-content:center;position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--card) 88%,transparent);-webkit-backdrop-filter:saturate(1.6) blur(14px);backdrop-filter:saturate(1.6) blur(14px);color:var(--tx);border-bottom:1px solid var(--bd);padding:calc(12px + env(safe-area-inset-top,0px)) 16px 12px;margin-top:calc(-1 * env(safe-area-inset-top,0px));font:600 20px/1.2 var(--fd);letter-spacing:-.2px;text-align:center}
 .top .tt{flex:1;display:flex;align-items:center;justify-content:center;gap:7px;padding:0 44px;white-space:nowrap}.top .logo{flex:none;animation:spin 18s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}
-.jz{background:linear-gradient(90deg,#2fd36b,#00b844 55%,#0ea5a0);-webkit-background-clip:text;background-clip:text;color:transparent;font-weight:700}
+.jz{background:linear-gradient(90deg,#2fd36b,#00a83a 55%,#007e2c);-webkit-background-clip:text;background-clip:text;color:transparent;font-weight:700}
 /* Version label: tiny and muted, after the app name. Bump it by hand (0.01 per finished feature). */
 .ver{font:600 10px/1 'Nunito',sans-serif;color:var(--mu);opacity:.7;margin-left:5px;letter-spacing:.2px;vertical-align:1px;-webkit-text-fill-color:currentColor}
 .gear{position:absolute;right:10px;bottom:7px;background:none;color:var(--mu);width:40px;height:40px;padding:0;display:flex;align-items:center;justify-content:center;border-radius:12px}.gear.on{color:var(--brand);background:color-mix(in srgb,var(--brand) 13%,transparent)}
 nav{position:fixed;z-index:6;left:0;right:0;bottom:0;display:flex;align-items:center;gap:0;background:color-mix(in srgb,var(--card) 92%,transparent);-webkit-backdrop-filter:saturate(1.6) blur(14px);backdrop-filter:saturate(1.6) blur(14px);border-top:1px solid var(--bd);padding:5px 6px calc(5px + env(safe-area-inset-bottom,0px))}
 nav button{flex:1 1 0;min-width:0;background:none;color:var(--mu);border-radius:16px;padding:7px 0 5px;font-size:11px;font-weight:600;letter-spacing:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px}
 nav button>span{display:block;max-width:100%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;line-height:1.2}
-nav button{transition:color .25s}nav button.on{color:var(--tc)}
+nav button{transition:color .25s}nav button.on{color:var(--tc)}:root[data-theme="dark"] nav button.on{color:color-mix(in srgb,var(--tc) 50%,#fff)}
 nav button:not(.qab):is(:active,.prs){transform:none;filter:none}
 .nh{flex:1 1 0;display:flex;gap:0;min-width:0;position:relative;z-index:1}.nh button{flex:1 1 0;min-width:0}.ni{flex:none;width:24px;height:24px}
 /* One small highlight pill that sits behind the active tab's icon only and glides between tabs; the buttons themselves never move */
-.hl{position:absolute;left:0;top:0;z-index:0;pointer-events:none;border-radius:16px;width:var(--hw,0);height:var(--hh,0);transform:translate3d(var(--hx,0),var(--hy,0),0);background:color-mix(in srgb,var(--hc,#ff6a2b) 14%,transparent);opacity:var(--ho,0);transition:transform .34s var(--bounce),width .34s var(--bounce),opacity .2s,background .25s}
+.hl{position:absolute;left:0;top:0;z-index:0;pointer-events:none;border-radius:16px;width:var(--hw,0);height:var(--hh,0);transform:translate3d(var(--hx,0),var(--hy,0),0);background:color-mix(in srgb,var(--hc,#007e2c) 14%,transparent);opacity:var(--ho,0);transition:transform .34s var(--bounce),width .34s var(--bounce),opacity .2s,background .25s}
 nav.drag .hl{transition:none}
 /* Neighbouring tab shown beside the current one while swiping */
 #peek{position:fixed;left:0;right:0;bottom:0;z-index:4;overflow:hidden;pointer-events:none;background:var(--bg);will-change:transform}
 #peek>.view{max-width:1100px;margin:0 auto;padding:12px}
-nav button.qab,nav button.qab.on{flex:none;width:60px;height:60px;margin:-24px 6px 0;border-radius:50%;background:linear-gradient(135deg,#ff3d71,#ff8a3d);color:#fff;padding:0;justify-content:center;gap:0;box-shadow:0 8px 20px -4px #ff3d7180;border:4px solid var(--bg)}
+nav button.qab,nav button.qab.on{flex:none;width:60px;height:60px;margin:-24px 6px 0;border-radius:50%;background:linear-gradient(135deg,#007e2c,#00a83a);color:#fff;padding:0;justify-content:center;gap:0;box-shadow:0 8px 20px -4px #00a83a80;border:4px solid var(--bg)}
 nav button.qab b{font:600 28px/.9 var(--fd)}nav button.qab span{font-size:9px;font-weight:800;overflow:visible}
 
 /* ===== Toast ===== */
@@ -124,7 +127,7 @@ nav button.qab b{font:600 28px/.9 var(--fd)}nav button.qab span{font-size:9px;fo
 /* ===== Home tiles & donut ===== */
 .tiles{display:grid;grid-template-columns:1fr 1fr;gap:10px}
 .tile{position:relative;overflow:hidden;padding:14px 16px;min-width:0;color:#fff;transition:background .3s}.tile .mu{font-size:12px;color:#ffffffd9;font-weight:500}.tile b{display:block;font:600 27px/1.15 var(--fd);white-space:nowrap;margin-top:2px}
-.tile.good{background:linear-gradient(135deg,#2fd27a,#0e9f6e)}.tile.bad{background:linear-gradient(135deg,#ff5c85,#e8295b)}.tile.zero{background:linear-gradient(135deg,#a58fb5,#6f5b80)}.tile.due{background:linear-gradient(135deg,#ffb020,#ff6a2b)}.tile.bud{background:linear-gradient(135deg,#22b8cf,#3d5afe)}.tile.full{grid-column:1/-1}.tile.hold{background:linear-gradient(135deg,#4a3a5c,#22162b);box-shadow:var(--sh),inset 0 0 0 1px #ffffff26}
+.tile.good{background:linear-gradient(135deg,#00a83a,#007e2c)}.tile.bad{background:linear-gradient(135deg,#ff5c85,#e8295b)}.tile.zero{background:linear-gradient(135deg,#6b7a8c,#4f5d6e)}.tile.due{background:linear-gradient(135deg,#f27a12,#ac570d)}.tile.bud{background:linear-gradient(135deg,#1f6fe0,#1d68d3)}.tile.full{grid-column:1/-1}.tile.hold{background:linear-gradient(135deg,#4f5d6e,#1f252d);box-shadow:var(--sh),inset 0 0 0 1px #ffffff26}
 @media(min-width:760px){.tiles{grid-template-columns:repeat(4,minmax(0,1fr))}}
 .bp{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:0 0 14px}.bp div{background:color-mix(in srgb,var(--pc) 8%,var(--card));border:0;border-radius:16px;padding:10px 14px}.bp b{display:block;font:600 21px/1.2 var(--fd)}
 .pie{display:flex;gap:18px;align-items:center;max-width:620px;margin:0 auto}.pie svg{width:156px;flex:none}
@@ -138,7 +141,7 @@ nav button.qab b{font:600 28px/.9 var(--fd)}nav button.qab span{font-size:9px;fo
 .cc:after{content:"";position:absolute;right:-60px;top:-60px;width:200px;height:200px;border-radius:50%;background:#ffffff14}.cc>*{position:relative;z-index:1}
 .cct{display:flex;justify-content:space-between;align-items:center}.ccn{font-size:17px;font-weight:700;letter-spacing:.3px}
 .chip{width:38px;height:28px;border-radius:6px;background:linear-gradient(135deg,#fde68a,#d4a72c);box-shadow:inset 0 0 0 1px #00000026}
-.ccm span{display:block;font-size:11px;opacity:.85;text-transform:uppercase;letter-spacing:.8px}.ccm b{font:600 30px/1.2 var(--fd)}.ccm b.ccneg{color:#fecaca}
+.ccm span{display:block;font-size:11px;opacity:.85;text-transform:uppercase;letter-spacing:.8px}.ccm b{font:600 30px/1.2 var(--fd)}.ccm b.ccneg{color:#ffe0dc}
 .ccbar{height:6px;border-radius:3px;background:#ffffff33;overflow:hidden}.ccbar i{display:block;height:100%;transition:width .35s}
 .ccb{display:flex;justify-content:space-between}.ccb span{display:block;font-size:10px;opacity:.8;text-transform:uppercase;letter-spacing:.8px}.ccb b{font-size:15px}.ccb div:last-child{text-align:right}
 
@@ -152,8 +155,8 @@ nav button.qab b{font:600 28px/.9 var(--fd)}nav button.qab span{font-size:9px;fo
 .snm{flex:1;min-width:0;display:flex;flex-direction:column}.snm b,.snm .mu{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.snm b{font-weight:600}
 .sright{flex:none;display:flex;flex-direction:column;align-items:flex-end;gap:3px}.sright b{font-weight:700}
 .dchip{font-size:12px;font-weight:600;padding:2px 9px;border-radius:999px;background:var(--fld);color:var(--mu);white-space:nowrap}
-.dchip.soon{background:color-mix(in srgb,#f97316 15%,transparent);color:#ea580c}.dchip.late{background:color-mix(in srgb,var(--neg) 14%,transparent);color:var(--neg)}
-:root[data-theme="dark"] .dchip.soon{color:#fb923c}
+.dchip.soon{background:color-mix(in srgb,#f27a12 15%,transparent);color:#ac570d}.dchip.late{background:color-mix(in srgb,var(--neg) 14%,transparent);color:var(--neg)}
+:root[data-theme="dark"] .dchip.soon{color:#ffa24a}
 .spaid{flex:none;padding:6px 12px;font-size:13px}
 .subrow[open] summary{padding-bottom:6px}.sedit{padding:0 0 12px 52px}
 @media(max-width:380px){.sedit{padding-left:0}}
@@ -161,8 +164,8 @@ nav button.qab b{font:600 28px/.9 var(--fd)}nav button.qab span{font-size:9px;fo
 /* ===== Accounts ===== */
 .asum .big{display:block;font:600 38px/1.1 var(--fd);margin:2px 0 4px}
 .aedit{padding:2px 0 12px}
-.dchip.up{background:color-mix(in srgb,#16a34a 14%,transparent);color:#16a34a}.dchip.down{background:color-mix(in srgb,var(--neg) 14%,transparent);color:var(--neg)}
-:root[data-theme="dark"] .dchip.up{color:#4ade80}
+.dchip.up{background:color-mix(in srgb,#00a83a 14%,transparent);color:#007e2c}.dchip.down{background:color-mix(in srgb,var(--neg) 14%,transparent);color:var(--neg)}
+:root[data-theme="dark"] .dchip.up{color:#2fd36b}
 
 /* ===== Card color swatches ===== */
 .sw{display:flex;flex-wrap:wrap;gap:10px;padding:4px 0}.sw button{width:34px;height:34px;padding:0;border-radius:50%;box-shadow:none;transition:transform .25s var(--bounce),box-shadow .15s}
@@ -203,7 +206,7 @@ body.dragmode{user-select:none;-webkit-user-select:none;cursor:grabbing}
 .view,#peek>.view{grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr))}
 @media(max-width:380px){.top .tt{padding:0 56px 0 8px}}
 @media(max-width:380px){.row:not(.ed) input[type=number]{flex:0 1 auto;min-width:0}} /* item rows keep the amount full width; their text field gives way instead */
-</style></head><body><header class="top"><span class="tt"><svg class="logo" viewBox="0 0 32 32" width="26" height="26" aria-hidden="true"><circle cx="16" cy="16" r="15" fill="#00a83a"/><circle cx="16" cy="16" r="12.2" fill="#dcf8e5"/><circle cx="16" cy="16" r="10.6" fill="#2fd36b"/><path d="M16 6v20M6 16h20M8.6 8.6l14.8 14.8M23.4 8.6 8.6 23.4" stroke="#dcf8e5" stroke-width="1.7" stroke-linecap="round"/><circle cx="16" cy="16" r="2.2" fill="#dcf8e5"/></svg><span><span class="jz">Big Minty</span> Finances <span class="ver">v0.35.1</span></span></span><button id="gear" class="gear" aria-label="Settings" data-a="gear"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.820l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.830-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg></button></header><div class="vclip"><main id="app" class="view"></main></div><nav id="nav"></nav><div id="toast" role="status" aria-live="polite"></div><div id="dlg" hidden></div>
+</style></head><body><header class="top"><span class="tt"><svg class="logo" viewBox="0 0 32 32" width="26" height="26" aria-hidden="true"><circle cx="16" cy="16" r="15" fill="#00a83a"/><circle cx="16" cy="16" r="12.2" fill="#dcf8e5"/><circle cx="16" cy="16" r="10.6" fill="#2fd36b"/><path d="M16 6v20M6 16h20M8.6 8.6l14.8 14.8M23.4 8.6 8.6 23.4" stroke="#dcf8e5" stroke-width="1.7" stroke-linecap="round"/><circle cx="16" cy="16" r="2.2" fill="#dcf8e5"/></svg><span><span class="jz">Big Minty</span> Finances <span class="ver">v0.36.0</span></span></span><button id="gear" class="gear" aria-label="Settings" data-a="gear"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.820l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.830-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg></button></header><div class="vclip"><main id="app" class="view"></main></div><nav id="nav"></nav><div id="toast" role="status" aria-live="polite"></div><div id="dlg" hidden></div>
 <script src="feedback.js"></script>
 <script src="sync.js"></script>
 <script src="guard.js"></script>
@@ -213,10 +216,10 @@ body.dragmode{user-select:none;-webkit-user-select:none;cursor:grabbing}
 // =====================================================================
 const LS='budget-v1';                      // localStorage key (don't change: it holds your data)
 const G=['Needs','Wants','Savings'],TG={Needs:.5,Wants:.3,Savings:.2};
-const PCOL=[['#ff6a2b','#ff3d71'],['#8b3ff0','#e0409f'],['#3d5afe','#8b3ff0'],['#17a65a','#0ea5a0'],['#ff3d71','#ff8a3d'],['#00a99b','#3d5afe']],pcol=i=>PCOL[i%PCOL.length][0],pgrad=i=>`linear-gradient(135deg,${PCOL[i%PCOL.length][0]},${PCOL[i%PCOL.length][1]})`; // paycheck colors
-const TC={home:['#ff6a2b','#ff3d71'],budget:['#17a65a','#0ea5a0'],cats:['#8b3ff0','#e0409f'],quick:['#ff3d71','#ff8a3d'],acc:['#3d5afe','#8b3ff0'],debt:['#e8295b','#ff8a3d'],subs:['#00a99b','#3d5afe'],more:['#8b3ff0','#ff3d71']}; // tab colors
-const PAL=['#ff6a2b','#ff3d71','#8b3ff0','#3d5afe','#17a65a','#00a99b','#ffb020','#c2185b'];          // pie slices
-const CCG=[['#ff3d71','#ff8a3d'],['#8b3ff0','#ff5fa2'],['#3d5afe','#00c2d1'],['#0e9f6e','#9ad83a'],['#e8295b','#ffb020'],['#2b1a2e','#6b4b73'],['#ff6a2b','#ffb020'],['#00a99b','#17a65a']]; // card faces
+const PCOL=[['#ac570d','#ca2c37'],['#7b2ff0','#ca2c37'],['#1d68d3','#7b2ff0'],['#007e2c','#1d68d3'],['#ca2c37','#ac570d'],['#007e2c','#1d68d3']],pcol=i=>PCOL[i%PCOL.length][0],pgrad=i=>`linear-gradient(135deg,${PCOL[i%PCOL.length][0]},${PCOL[i%PCOL.length][1]})`; // paycheck colors
+const TC={home:['#ac570d','#ca2c37'],budget:['#007e2c','#1d68d3'],cats:['#7b2ff0','#ca2c37'],quick:['#ca2c37','#ac570d'],acc:['#1d68d3','#7b2ff0'],debt:['#ca2c37','#ac570d'],subs:['#007e2c','#1d68d3'],more:['#7b2ff0','#ca2c37']}; // tab colors
+const PAL=['#f27a12','#e8333f','#7b2ff0','#1f6fe0','#00a83a','#a66bff','#e0a800','#ff6b6b'];          // pie slices
+const CCG=[['#ca2c37','#ac570d'],['#7b2ff0','#ca2c37'],['#1d68d3','#1f6fe0'],['#007e2c','#00a83a'],['#ca2c37','#ac570d'],['#1f252d','#4f5d6e'],['#ac570d','#f27a12'],['#007e2c','#00a83a']]; // card faces
 const MO=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
 const FREQ=['Monthly','Bi-Weekly','Weekly'];
 
@@ -400,7 +403,7 @@ const note=t=>`<div class="mu" style="margin-top:6px">${t}</div>`;
 // A money amount that counts up/down to its new value when it changes
 const P=n=>num(n).toLocaleString(undefined,{minimumFractionDigits:2,maximumFractionDigits:2}); // entry rows show plain amounts, no $
 const N=(v,cls='',tag='b')=>`<${tag} class="${cls}" data-n="${num(v).toFixed(2)}">${$$(num(v))}</${tag}>`;
-const rbar=(b,rem)=>{const f=b>0?rem/b:(rem<0?-1:0),w=f<0?100:Math.min(100,Math.max(0,f*100)),col=f>0.5?'#16a34a':f>0.2?'#eab308':'#dc2626';return `<div class="bar" style="margin-bottom:4px"><i style="width:${w}%;background:${col}"></i></div>`};
+const rbar=(b,rem)=>{const f=b>0?rem/b:(rem<0?-1:0),w=f<0?100:Math.min(100,Math.max(0,f*100)),col=f>0.5?'#00a83a':f>0.2?'#e0a800':'#e8333f';return `<div class="bar" style="margin-bottom:4px"><i style="width:${w}%;background:${col}"></i></div>`};
 // An editable transaction row (date · description · amount · delete), optionally draggable
 const txRow=(lp,j,drag)=>`<div class="row ed"${drag?` data-dl="${lp}" data-di="${j}"`:''}>${drag?DH:''}${I(`${lp}.${j}.d`,'date')}${I(`${lp}.${j}.t`)}${I(`${lp}.${j}.a`,'number','a')}${X(lp,j)}</div>`;
 // A new-transaction form row; fields get ids <pre>d, <pre>t, <pre>a (read back by readTx)
@@ -515,7 +518,7 @@ function vCats(){const cats=S.checks[K].cats,p='checks.'+K+'.cats';
  +`<button data-a="addCat">+ Add category</button>`}
 
 // ---- Accounts ----
-const ACOL=['#3d5afe','#17a65a','#8b3ff0','#ff6a2b','#ff3d71','#00a99b','#ffb020','#c2185b'],accCol=i=>ACOL[i%ACOL.length];
+const ACOL=['#1f6fe0','#00a83a','#7b2ff0','#f27a12','#e8333f','#4a9bff','#e0a800','#ff6b6b'],accCol=i=>ACOL[i%ACOL.length];
 const monthStart=()=>tdy().slice(0,8)+'01';
 const accDelta=(a,from)=>sum(a.tx.filter(t=>(t.d||'')>=from&&!/^initial/i.test(t.t||'')),t=>num(t.a));
 function accRow(a,i){const p='acc.'+i,bal=accTot(a),dm=accDelta(a,monthStart()),last=a.tx.reduce((m,t)=>(t.d||'')>m?t.d:m,''),n=a.tx.length;
@@ -548,7 +551,7 @@ function vAcc(){const tot=sum(S.acc,accTot),ms=monthStart(),dm=sum(S.acc,a=>accD
  +`<div class="card wide"><div class="row"><input id="an" type="text" placeholder="New account name"><button data-a="addAcc" style="white-space:nowrap">+ Add</button></div></div>`}
 
 // ---- Debt ----
-function ccCard(c,i){const p='cards.'+i,ow=cOwed(c),av=cAvail(c),L=num(c.limit),f=L>0?av/L:0,w=Math.max(0,Math.min(100,f*100)),col=f>0.5?'#4ade80':f>0.2?'#facc15':'#f87171',g=CCG[(c.col!=null?c.col:i)%CCG.length],cur=(c.col!=null?c.col:i)%CCG.length;
+function ccCard(c,i){const p='cards.'+i,ow=cOwed(c),av=cAvail(c),L=num(c.limit),f=L>0?av/L:0,w=Math.max(0,Math.min(100,f*100)),col=f>0.5?'#2fd36b':f>0.2?'#ffd43b':'#ff6b6b',g=CCG[(c.col!=null?c.col:i)%CCG.length],cur=(c.col!=null?c.col:i)%CCG.length;
  const ch=sum(c.tx.filter(t=>num(t.a)>0),t=>num(t.a)),pd=-sum(c.tx.filter(t=>num(t.a)<0),t=>num(t.a)),lb=t=>`<span class="mu" style="width:90px">${t}</span>`;
  return `<div class="card ccw"><div class="cc" style="background:linear-gradient(135deg,${g[0]},${g[1]})"><div class="cct"><span class="ccn">${esc(c.n||'Card')}</span><span class="chip"></span></div><div class="ccm"><span>Available credit</span><b class="${av<0?'ccneg':''}">${$$(av)}</b></div><div class="ccbar"><i style="width:${w}%;background:${col}"></i></div><div class="ccb"><div><span>Owed</span><b>${$$(ow)}</b></div><div><span>Limit</span><b>${$$(L)}</b></div></div></div>
  ${txForm('cc'+i,'What was it?','style="margin-top:10px"')}
@@ -572,7 +575,7 @@ function vDebt(){return `<h2>Credit cards</h2>`+S.cards.map(ccCard).join('')+`<b
 
 // ---- Subscriptions ----
 // ---- Subscriptions ----
-const SBC=['#ff3d71','#8b3ff0','#3d5afe','#00a99b','#17a65a','#ffb020','#ff6a2b','#e8295b','#6d4cff','#7cb518'];
+const SBC=['#e8333f','#7b2ff0','#1f6fe0','#4a9bff','#00a83a','#e0a800','#f27a12','#ca2c37','#a66bff','#2fd36b'];
 const subCol=s=>{let h=0;for(const ch of (s.n||'?'))h=(h*31+ch.charCodeAt(0))>>>0;return SBC[h%SBC.length]};
 const subNext=s=>s.last?subOv(s)||stepDate(s.last,s.f,1):'';
 const dayDiff=d=>Math.round((new Date(d+'T00:00')-new Date(tdy()+'T00:00'))/864e5);
@@ -769,7 +772,7 @@ let DNT=0;function dnTimer(){clearTimeout(DNT);if(S.set.theme!='daynight')return
 document.addEventListener('visibilitychange',()=>{if(!document.hidden&&S&&S.set.theme=='daynight'&&document.documentElement.dataset.theme!=themeOf('daynight'))R()});   // timers pause while the phone sleeps
 let RK='',PP={};
 function confetti(){toast('Everything is paid. Nice!');if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
- const C=['#ff6a2b','#ff3d71','#8b3ff0','#3d5afe','#17a65a','#ffb020','#00a99b'],box=document.createElement('div');box.className='confetti';
+ const C=['#00a83a','#2fd36b','#007e2c','#dcf8e5','#2fd36b','#00a83a','#007e2c'],box=document.createElement('div');box.className='confetti';
  for(let i=0;i<80;i++){const s=document.createElement('i'),w=6+Math.random()*6;s.style.cssText=`left:${Math.random()*100}%;width:${w}px;height:${w*(1+Math.random())}px;background:${C[i%C.length]};border-radius:${Math.random()<.4?'50%':'3px'};animation-delay:${Math.random()*.3}s;animation-duration:${1.5+Math.random()*1.2}s;--dx:${((Math.random()-.5)*180).toFixed(0)}px;--r:${(Math.random()*900-450).toFixed(0)}deg`;box.appendChild(s)}
  document.body.appendChild(box);setTimeout(()=>box.remove(),3200)}
 // Celebrate only when checking something off takes "Still to pay" to zero
@@ -788,7 +791,7 @@ function R(){const de=document.documentElement,th=S.set.theme||'system';de.datas
 function hlBox(id){const nav=document.getElementById('nav'),b=nav.querySelector(`button[data-id="${id}"]`);if(!b)return null;const n=nav.getBoundingClientRect(),br=b.getBoundingClientRect(),q=id=='quick',ic=b.querySelector('.ni'),r=ic?ic.getBoundingClientRect():br;
  // Pill hugs the icon: up to 48px wide (never wider than the slot) and 30px tall, centred on the icon
  const w=Math.min(48,br.width-4),h=30,cx=r.left+r.width/2-n.left,cy=r.top+r.height/2-n.top;
- return {x:cx-w/2,y:cy-h/2,w,h,o:q?0:1,c:q?'#ff3d71':(TABS.find(t=>t[0]==id)||[])[4]||'#ff6a2b'}}
+ return {x:cx-w/2,y:cy-h/2,w,h,o:q?0:1,c:q?'#007e2c':(TABS.find(t=>t[0]==id)||[])[4]||'#ac570d'}}
 function placeHL(a,b,p=0){const nav=document.getElementById('nav'),A=hlBox(a);if(!A){nav.style.setProperty('--ho','0');return}
  const B=b&&hlBox(b)||A,L=(u,v)=>u+(v-u)*p,s=nav.style;
  s.setProperty('--hx',L(A.x,B.x).toFixed(1)+'px');s.setProperty('--hy',L(A.y,B.y).toFixed(1)+'px');s.setProperty('--hw',L(A.w,B.w).toFixed(1)+'px');s.setProperty('--hh',L(A.h,B.h).toFixed(1)+'px');s.setProperty('--ho',L(A.o,B.o).toFixed(3));
