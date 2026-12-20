@@ -4,10 +4,8 @@ Paycheck-by-paycheck budgeting in your browser. Every paycheck gets its own budg
 subscriptions land in the paycheck they are due in, so you always see what is still to pay and what is left. Includes
 spending tags, bank accounts, credit cards and loans, subscriptions with reminders, backups and optional sync.
 
-Part of the Big apps, with [Big Saucy Recipes](https://github.com/dontdoubtdusty/cooking),
-[Big Skinny Health](https://github.com/dontdoubtdusty/diet), [Big Tidy Reminders](https://github.com/dontdoubtdusty/reminders),
-[Big Shiny Rounds](https://github.com/dontdoubtdusty/cleaning) and [Big Healthy Habits](https://github.com/dontdoubtdusty/habits);
-[Big Juicy Suite](https://github.com/dontdoubtdusty/suite) holds them all in one place.
+Part of the Big apps, with [Big Saucy Recipes](https://github.com/dontdoubtdusty/cooking), [Big Skinny Health](https://github.com/dontdoubtdusty/diet), [Big Nudgy Reminders](https://github.com/dontdoubtdusty/reminders), [Big Shiny Rounds](https://github.com/dontdoubtdusty/cleaning), [Big Healthy Habits](https://github.com/dontdoubtdusty/habits) and [Big Tidy Home](https://github.com/dontdoubtdusty/backroom-cleanup);
+[Big Juicy Suite](https://github.com/dontdoubtdusty/suite) holds all of them except Big Shiny Rounds in one place.
 
 <img src="docs/screenshot-home.jpg" alt="Home tab in light theme: the paycheck, its four tiles and where the money goes" width="320">
 <img src="docs/screenshot-subs.jpg" alt="Subs tab in dark theme: monthly and yearly totals, what is due this paycheck and what is coming up" width="320">
