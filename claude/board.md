@@ -2,6 +2,7 @@
 
 ## Doing
 ## Needs testing
+- **Trends card, 0.38.0** [Catch Up M2]: built 2026-12-21, not pushed. On the phone: Home ends with Trends: your last 6 paychecks as spent of what came in (red when over), an average, then each tag with a small column per paycheck. Check the numbers against two paychecks you know; the paycheck you're in now says "so far". Check: `node budget/claude/check-trends.js budget <empty folder>`.
 - **Connie fixes, 0.37.0** [Accessibility]: built in 0.37.0. Darker chips, tags, "!" badge, greeting and Delete links; "Over by $X" in words; rows move with up/down arrows on the handle; 48 px targets (the paycheck dots stay 32 px, the arrows do the same job; Paid checkboxes 24 px, spaced); every box named; Enter adds in quick add; focus stays put after a change; 12 px text. Test: a11y-check light and dark, Budget at 320 px, VoiceOver/TalkBack on the Budget tab.
 - **Connie color fixes** [Accessibility]: built in 0.36.1. Flat Ink tiles with full white labels, Soft text in dark mode, shared two-tone focus ring. Check: Home tiles in both themes, a paycheck name and tag in dark mode, Tab through Budget and Tags; the paycheck date shows the browser's square on the calendar button.
 ## Up next

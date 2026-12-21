@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.38.0 (2026-12-21)
+- A **Trends** card at the bottom of Home looks back over your last 6 paychecks. Each one shows what you spent of what came in, with a bar that turns red when you spent more than you got, plus your average and how much that leaves over.
+- Under it, each tag shows a small column per paycheck, oldest to newest, so you can see Groceries creep up or Fun calm down. Your top 8 tags get their own row; the rest share one called Other.
+- "Spent" counts what you logged under tags plus the bills, subscriptions and loan payments marked paid. Logged paychecks count too, and the paycheck you're in now is marked "so far" and left out of the average.
+
 ## 0.37.0 (2026-12-21)
 - Over budget on Home's 50 / 30 / 20 now says so in words, "Over by $X", not only in red. The saved paycheck viewer says "over by" too.
 - Buttons, boxes and drag handles are at least 48 px, easier to hit with a thumb. The "Payroll deductions" header was only 23 px tall.

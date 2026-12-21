@@ -219,7 +219,13 @@ summary{min-height:48px}
 .dh{min-width:48px;min-height:48px;display:inline-flex;align-items:center;justify-content:center}
 .dt:focus-within{outline:2px solid var(--fr)!important;outline-offset:2px;box-shadow:0 0 0 2px var(--fh)!important}
 label.dt{min-height:48px}
-</style></head><body><header class="top"><span class="tt"><svg class="logo" viewBox="0 0 32 32" width="26" height="26" aria-hidden="true"><circle cx="16" cy="16" r="15" fill="#00a83a"/><circle cx="16" cy="16" r="12.2" fill="#dcf8e5"/><circle cx="16" cy="16" r="10.6" fill="#2fd36b"/><path d="M16 6v20M6 16h20M8.6 8.6l14.8 14.8M23.4 8.6 8.6 23.4" stroke="#dcf8e5" stroke-width="1.7" stroke-linecap="round"/><circle cx="16" cy="16" r="2.2" fill="#dcf8e5"/></svg><span><span class="jz">Big Minty</span> Finances <span class="ver">v0.37.0</span></span></span><button id="gear" class="gear" aria-label="Settings" data-a="gear"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.820l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.830-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg></button></header><div class="vclip"><main id="app" class="view"></main></div><nav id="nav"></nav><div id="toast" role="status" aria-live="polite"></div><div id="dlg" hidden></div>
+/* Trends card: one row per tag with a small column per paycheck (Catch Up M2) */
+.trow{display:grid;grid-template-columns:minmax(0,1fr) 92px 86px;align-items:center;gap:10px;padding:5px 0;font-size:14px;font-variant-numeric:tabular-nums}
+.trow b{text-align:right;white-space:nowrap}
+.trow .tn{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.tsp{display:flex;align-items:flex-end;gap:2px;height:28px;border-bottom:1px solid var(--bd)}
+.tsp i{flex:1;background:var(--ac);border-radius:4px 4px 0 0}
+</style></head><body><header class="top"><span class="tt"><svg class="logo" viewBox="0 0 32 32" width="26" height="26" aria-hidden="true"><circle cx="16" cy="16" r="15" fill="#00a83a"/><circle cx="16" cy="16" r="12.2" fill="#dcf8e5"/><circle cx="16" cy="16" r="10.6" fill="#2fd36b"/><path d="M16 6v20M6 16h20M8.6 8.6l14.8 14.8M23.4 8.6 8.6 23.4" stroke="#dcf8e5" stroke-width="1.7" stroke-linecap="round"/><circle cx="16" cy="16" r="2.2" fill="#dcf8e5"/></svg><span><span class="jz">Big Minty</span> Finances <span class="ver">v0.38.0</span></span></span><button id="gear" class="gear" aria-label="Settings" data-a="gear"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.820l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.830-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg></button></header><div class="vclip"><main id="app" class="view"></main></div><nav id="nav"></nav><div id="toast" role="status" aria-live="polite"></div><div id="dlg" hidden></div>
 <script src="feedback.js"></script>
 <script src="sync.js"></script>
 <script src="guard.js"></script>
@@ -467,7 +473,32 @@ function vHome(){
  <div class="card wide"><h3><span>Where this paycheck goes</span></h3><div class="bp"><div><span class="mu">Budget</span>${N(r.budget)}</div><div><span class="mu">Planned</span>${N(r.exp)}</div></div>${pieSvg(c,r)}</div>
  <div class="card"><div class="sec">50 / 30 / 20</div>${G.map(g=>{const t=r.inc*TG[g],a=r.by[g];return `<div class="ln"><span>${g}</span><b class="${a>t?'neg':''}">${$$(a)} / ${$$(t)}</b></div>${bar(t?a/t*100:0,a>t)}${a>t?`<div class="ovr neg">Over by ${$$(a-t)}</div>`:''}`}).join('')}</div>
  <div class="card"><div class="sec">Left to spend</div>${c.cats.map(k=>{const rem=k.b-spent(k);return `<div class="ln"><span>${esc(k.n)}</span><b class="${cl(rem)}">${$$(rem)}</b></div>${rbar(k.b,rem)}`}).join('')}</div>
- <div class="card g2"><div><div class="sec">Still to pay</div>${lines(un.map(i=>[i.n,$$(i.a)]).concat(due))||`<span class="pos b">All paid ${ICK}</span>`}</div><div><div class="sec">Accounts</div>${lines(S.acc.map(a=>[a.n,$$(accTot(a))]))}<div class="sec" style="margin-top:10px">Credit available</div>${lines(S.cards.map(k=>[k.n,$$(cAvail(k))]))}</div></div>`}
+ <div class="card g2"><div><div class="sec">Still to pay</div>${lines(un.map(i=>[i.n,$$(i.a)]).concat(due))||`<span class="pos b">All paid ${ICK}</span>`}</div><div><div class="sec">Accounts</div>${lines(S.acc.map(a=>[a.n,$$(accTot(a))]))}<div class="sec" style="margin-top:10px">Credit available</div>${lines(S.cards.map(k=>[k.n,$$(cAvail(k))]))}</div></div>`+trendsCard()}
+
+// ---- Trends (Catch Up M2): the last 6 paychecks paid out up to today, live ones and logged copies, oldest first ----
+function trendChecks(){const t=tdy(),L=S.checks.map((c,i)=>({c,i})).filter(x=>x.c.date<=t).concat((S.logs||[]).filter(g=>g&&g.c).map(g=>({c:g.c,i:-1})));
+ L.sort((a,b)=>a.c.date<b.c.date?-1:a.c.date>b.c.date?1:0);return L.slice(-6)}
+// What a paycheck spent: everything bought under its tags, plus the bills, subs and loan payments marked paid
+const spentOf=c=>sum(c.cats||[],spent)+sum(c.items.filter(i=>!i.cat&&i.paid),i=>num(i.a));
+// One tag's spending in each of the paychecks, matched by name, so a renamed or new tag starts its own row
+function tagRows(L){const by=new Map();
+ L.forEach((x,j)=>(x.c.cats||[]).forEach(k=>{const key=(k.n||'').trim().toLowerCase()||'untitled';let r=by.get(key);if(!r){r={n:k.n||'Untitled',v:L.map(()=>0)};by.set(key,r)}r.n=k.n||r.n;r.v[j]+=spent(k)}));
+ return [...by.values()].filter(r=>r.v.some(Boolean)).sort((a,b)=>sum(b.v,Number)-sum(a.v,Number))}
+function trendsCard(){const L=trendChecks(),t=tdy();
+ if(L.length<2)return `<div class="card wide"><h3><span>Trends</span></h3><p class="mu" style="margin:0">After your second paycheck, this shows what came in and what went out, and what each tag spent, across your last 6 paychecks.</p></div>`;
+ const lab=x=>fd(x.c.date)+(x.i>=0&&chkEnd(x.i)>t?' · so far':'');
+ const rows=L.map(x=>{const inc=calc(x.c).inc,sp=spentOf(x.c),over=sp>inc;
+  return `<div class="ln"><span>${lab(x)}</span><b class="${over?'neg':''}">${$$(sp)} of ${$$(inc)}</b></div><div class="bar" style="margin-bottom:6px"><i style="width:${inc>0?Math.min(100,sp/inc*100):sp>0?100:0}%;background:${over?'var(--neg)':'var(--ac)'}"></i></div>`}).join('');
+ const done=L.filter(x=>!(x.i>=0&&chkEnd(x.i)>t)),n=done.length||1,aI=sum(done,x=>calc(x.c).inc)/n,aS=sum(done,x=>spentOf(x.c))/n;
+ const tags=tagRows(L),top=tags.slice(0,8),rest=tags.slice(8);
+ if(rest.length)top.push({n:'Other',v:L.map((_,j)=>sum(rest,r=>r.v[j]))});
+ const spark=r=>{const mx=Math.max(...r.v)||1;return `<span class="tsp" role="img" aria-label="${esc(r.n)}: ${L.map((x,j)=>fd(x.c.date)+' '+$$(r.v[j])).join(', ')}">${r.v.map((v,j)=>`<i title="${fd(L[j].c.date)}: ${$$(v)}" style="height:${v>0?Math.max(8,v/mx*100):0}%"></i>`).join('')}</span>`};
+ return `<div class="card wide"><h3><span>Trends</span><span class="mu">Last ${L.length} paychecks</span></h3>
+ <div class="sec">Spent of what came in</div>${rows}
+ ${done.length?`<div class="mu" style="margin:2px 0 10px">Average: ${$$(aS)} spent of ${$$(aI)} a paycheck${aI-aS>=0?', '+$$(aI-aS)+' left over':', '+$$(aS-aI)+' over'}.</div>`:''}
+ <div class="sec" style="margin-top:6px">By tag, oldest to newest</div>`
+ +(top.length?top.map(r=>`<div class="trow"><span class="tn">${esc(r.n)}</span>${spark(r)}<b>${$$(r.v[r.v.length-1])}</b></div>`).join('')+`<div class="mu" style="margin-top:4px">The amount on the right is the newest paycheck. Spent counts tag spending plus the bills marked paid.</div>`
+ :'<p class="mu" style="margin:0">No tag spending yet.</p>')+`</div>`}
 
 // First-run card: shown until dismissed (or replaced by an imported backup)
 const welcome=()=>`<div class="card wide"><h3><span>Welcome to Big Minty</span><button class="g" data-a="welcomeOff" aria-label="Dismiss">${ICX}</button></h3><p class="mu" style="margin:0 0 12px">Start by entering your pay date and take-home pay. Coming from the old file? Download a backup there, then import it here.</p><div class="row"><button data-a="tab" data-id="budget">Set up my paycheck</button><button class="g bd" data-a="tab" data-id="more">Import a backup</button></div></div>`;
