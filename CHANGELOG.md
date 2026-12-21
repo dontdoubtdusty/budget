@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.37.0 (2026-12-21)
+- Over budget on Home's 50 / 30 / 20 now says so in words, "Over by $X", not only in red. The saved paycheck viewer says "over by" too.
+- Buttons, boxes and drag handles are at least 48 px, easier to hit with a thumb. The "Payroll deductions" header was only 23 px tall.
+- The bottom bar's labels, the Add label, the version and the small tags are 12 px now, up from 9 to 11.
+- Small labels read more clearly: debt, late, down, up, soon and subscription tags, the "!" badge, the greeting, and the Delete links are darker against their backgrounds.
+- With a keyboard: rows move with the up and down arrow keys on their drag handle; Enter in the Add boxes adds the entry; you stay where you were after a change instead of jumping to the top; the date boxes show the focus ring.
+- Screen readers hear a name for every box (like "Amount for Rent" or "Take-home pay"), "Previous paycheck" and "Next paycheck" for the arrows, and the date for each paycheck dot.
+
 ## 0.36.1 (2026-12-21)
 - Colors follow the new color bible rules: Home tiles are flat Ink with full white labels (were white at 85% on lighter shades, 2.66 to 3.67:1); the round Add button is flat green Ink (was 3.15:1).
 - Text in a paycheck's or tab's color uses a text tone, Ink in light mode and Soft in dark ("14 days to payday" and paycheck names were Ink on dark, about 3:1); the violet tag follows the same rule.

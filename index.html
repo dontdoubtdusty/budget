@@ -16,8 +16,8 @@
 <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@500;600;700;800&display=swap" rel="stylesheet">
 <style>
 /* ===== Theme ===== */
-:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);color-scheme:light;--bg:#f2fbf5;--card:#fff;--fld:#e6f6eb;--tx:#0d281a;--mu:#507361;--ac:#007e2c;--bd:#d4f0de;--neg:#e8295b;--wn:#f08c00;--pc:#ac570d;--pc2:#ca2c37;--pt:#ac570d;--brand:#007e2c;--gl:10%;--tst:#0d281a;--sh:0 1px 2px rgba(10,70,35,.05),0 10px 24px -14px rgba(10,70,35,.22);--fast:.16s;--fd:'Fredoka','Nunito',system-ui,sans-serif;--bounce:cubic-bezier(.34,1.56,.64,1)}
-:root[data-theme="dark"]{color-scheme:dark;--bg:#111b17;--card:#1a2623;--fld:#23322d;--tx:#f0faf3;--mu:#7fa391;--ac:#2fd36b;--bd:#2a3e38;--neg:#ff5c85;--wn:#ffb020;--brand:#2fd36b;--pt:#ffa24a;--sh:0 10px 24px -16px rgba(0,0,0,.7);--gl:20%;--tst:#2a3e38}
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);color-scheme:light;--bg:#f2fbf5;--card:#fff;--fld:#e6f6eb;--tx:#0d281a;--mu:#507361;--ac:#007e2c;--bd:#d4f0de;--neg:#e8295b;--wn:#f08c00;--wnt:#9a4f00;--negt:#a8174a;--pc:#ac570d;--pc2:#ca2c37;--pt:#ac570d;--brand:#007e2c;--gl:10%;--tst:#0d281a;--sh:0 1px 2px rgba(10,70,35,.05),0 10px 24px -14px rgba(10,70,35,.22);--fast:.16s;--fd:'Fredoka','Nunito',system-ui,sans-serif;--bounce:cubic-bezier(.34,1.56,.64,1)}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#111b17;--card:#1a2623;--fld:#23322d;--tx:#f0faf3;--mu:#7fa391;--ac:#2fd36b;--bd:#2a3e38;--neg:#ff5c85;--wn:#ffb020;--wnt:#ffb020;--negt:#ff5c85;--brand:#2fd36b;--pt:#ffa24a;--sh:0 10px 24px -16px rgba(0,0,0,.7);--gl:20%;--tst:#2a3e38}
 /* Big apps palette block: copied whole from claude/kit/mobile/big-apps-colors.md in the GitHub root */
 :root{--hR:#ca2c37;--hO:#ac570d;--hY:#7a5a00;--hG:#007e2c;--hB:#1d68d3;--hV:#7b2ff0;--sR:#ff6b6b;--sO:#ffa24a;--sY:#ffd43b;--sG:#2fd36b;--sB:#4a9bff;--sV:#a66bff;--dn:#3d4651;--fr:#3d4651;--fh:#ffffff;--tR:#ca2c37;--tO:#ac570d;--tY:#7a5a00;--tG:#007e2c;--tB:#1d68d3;--tV:#7b2ff0}
 :root[data-theme="dark"]{--dn:#c9d1da;--fr:#c9d1da;--fh:#171b20;--tR:#ff6b6b;--tO:#ffa24a;--tY:#ffd43b;--tG:#2fd36b;--tB:#4a9bff;--tV:#a66bff}
@@ -36,7 +36,7 @@ main{max-width:1100px;margin:0 auto;padding:12px}
 h2,h3{margin:0 0 10px;font-family:var(--fd);font-weight:600}h2{font-size:20px;letter-spacing:-.2px}h3{font-size:16px;display:flex;justify-content:space-between;gap:8px}.wide h3{align-items:center}
 .view>h2{margin:8px 2px 0}
 summary{cursor:pointer;list-style:none}summary::-webkit-details-marker{display:none}
-.mu{color:var(--mu);font-size:13px}.neg{color:var(--neg)}.pos{color:var(--ac)}.b{font-weight:600}
+.mu{color:var(--mu);font-size:13px}.neg{color:var(--negt)}.ovr{font-size:13px;font-weight:700;margin:2px 0 6px}.pos{color:var(--ac)}.b{font-weight:600}
 .sec{display:block;font-size:12px;font-weight:800;letter-spacing:.7px;text-transform:uppercase;color:var(--mu);margin:2px 0 6px}
 
 /* ===== Cards & rows ===== */
@@ -50,10 +50,11 @@ summary{cursor:pointer;list-style:none}summary::-webkit-details-marker{display:n
 @media(max-width:520px){.g2{grid-template-columns:minmax(0,1fr);gap:16px}.g2>*+*{border-top:1px solid var(--bd);padding-top:14px}}
 .cur{position:relative;flex:none;display:flex}.row .cur input[type=number]{padding-left:18px}.cur::before{content:'$';position:absolute;left:8px;top:50%;transform:translateY(-50%);color:var(--mu);pointer-events:none}
 .ro{flex:1;padding:7px 8px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.ro.a{flex:none;width:90px;text-align:right}
-.tag{flex:none;font-size:10px;font-weight:800;letter-spacing:.4px;color:var(--tV);background:color-mix(in srgb,#7b2ff0 14%,transparent);border-radius:99px;padding:3px 8px}
-.tag.debt{color:#e8295b;background:color-mix(in srgb,#e8295b 14%,transparent)}.tag.sub{color:#1d68d3;background:color-mix(in srgb,#1f6fe0 14%,transparent)}
+.tag{flex:none;font-size:12px;font-weight:800;letter-spacing:.2px;color:var(--tV);background:color-mix(in srgb,#7b2ff0 14%,transparent);border-radius:99px;padding:3px 8px}
+.tag.debt{color:var(--negt);background:color-mix(in srgb,#e8295b 14%,transparent)}.tag.sub{color:#17529f;background:color-mix(in srgb,#1f6fe0 14%,transparent)}
+:root[data-theme="dark"] .tag.sub{color:#4a9bff}
 .bar{height:8px;background:var(--fld);border-radius:99px;overflow:hidden}.bar i{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,var(--pc),var(--pc2));transition:width .35s cubic-bezier(.2,.8,.2,1)}
-.bang{display:inline-flex;align-items:center;justify-content:center;width:18px;height:18px;margin-right:6px;border-radius:50%;background:var(--wn);color:#fff;font-weight:800;font-size:12px;line-height:1}
+.bang{display:inline-flex;align-items:center;justify-content:center;width:18px;height:18px;margin-right:6px;border-radius:50%;background:#9a4f00;color:#fff;font-weight:800;font-size:12px;line-height:1}
 
 /* ===== Inputs & buttons ===== */
 input[type=text],input[type=email],input[type=password],input[type=number],input[type=date],textarea,select{width:100%;padding:9px 10px;border:1px solid transparent;border-radius:12px;background:var(--fld);color:var(--tx);font:inherit;transition:border-color var(--fast),background var(--fast)}
@@ -79,13 +80,13 @@ input[type=checkbox].pop{animation:pop .3s cubic-bezier(.34,1.56,.64,1)}@keyfram
 button{background:linear-gradient(135deg,var(--pc),var(--pc2));color:#fff;border:0;border-radius:14px;padding:10px 16px;font:inherit;font-weight:800;cursor:pointer;box-shadow:0 6px 14px -6px color-mix(in srgb,var(--pc) 70%,transparent);transition:transform .25s var(--bounce),filter .1s,background var(--fast)}
 button.g,button.x,nav button,.seg button,.gear,.dots button,.pctop>button,#toast button,.warn .row button{box-shadow:none}
 button:is(:active,.prs){transform:scale(.93);filter:brightness(.95);transition-duration:.08s}
-button.g{background:none;color:var(--mu);padding:8px 10px;font-weight:600}button.x{background:none;color:var(--neg);padding:8px 8px;font-weight:600}
+button.g{background:none;color:var(--mu);padding:8px 10px;font-weight:600}button.x{background:none;color:var(--negt);padding:8px 8px;font-weight:600}
 /* Text delete buttons (Delete category, Delete card...) pull back by their padding so the words line up with the labels above */
 button.xt{margin-left:-8px}
 button.bd{border:1px solid var(--bd);color:var(--tx)}
 .seg{display:flex;gap:6px}.seg button{flex:1;background:var(--card);color:var(--tx);border:1px solid var(--bd)}
 .seg.qm button{border-radius:999px;padding:9px 6px}.seg.qm button.on{background:linear-gradient(135deg,var(--pc),var(--pc2));border-color:transparent;color:#fff;box-shadow:0 6px 14px -6px color-mix(in srgb,var(--pc) 70%,transparent)}
-.warn{border-color:var(--wn);background:color-mix(in srgb,var(--wn) 10%,var(--card))}.warn h3{color:var(--wn)}.warn .row button{padding:5px 10px;font-size:13px}
+.warn{border-color:var(--wn);background:color-mix(in srgb,var(--wn) 10%,var(--card))}.warn h3{color:var(--wnt)}.warn .row button{padding:5px 10px;font-size:13px}
 .view>.delchk{grid-column:1/-1;justify-self:center;margin:-4px 0 0;font-size:13px}
 
 /* ===== Header & bottom nav ===== */
@@ -93,10 +94,10 @@ button.bd{border:1px solid var(--bd);color:var(--tx)}
 .top .tt{flex:1;display:flex;align-items:center;justify-content:center;gap:7px;padding:0 44px;white-space:nowrap}.top .logo{flex:none;animation:spin 18s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}
 .jz{background:linear-gradient(90deg,#2fd36b,#00a83a 55%,#007e2c);-webkit-background-clip:text;background-clip:text;color:transparent;font-weight:700}
 /* Version label: tiny and muted, after the app name. Bump it by hand (0.01 per finished feature). */
-.ver{font:600 10px/1 'Nunito',sans-serif;color:var(--mu);opacity:.7;margin-left:5px;letter-spacing:.2px;vertical-align:1px;-webkit-text-fill-color:currentColor}
-.gear{position:absolute;right:10px;bottom:7px;background:none;color:var(--mu);width:40px;height:40px;padding:0;display:flex;align-items:center;justify-content:center;border-radius:12px}.gear.on{color:var(--brand);background:color-mix(in srgb,var(--brand) 13%,transparent)}
+.ver{font:600 12px/1 'Nunito',sans-serif;color:var(--mu);opacity:.7;margin-left:5px;letter-spacing:.2px;vertical-align:1px;-webkit-text-fill-color:currentColor}
+.gear{position:absolute;right:10px;bottom:7px;background:none;color:var(--mu);width:40px;height:40px;padding:0;display:flex;align-items:center;justify-content:center;border-radius:12px}.gear.on{color:var(--brand);background:color-mix(in srgb,var(--brand) 5%,transparent)}
 nav{position:fixed;z-index:6;left:0;right:0;bottom:0;display:flex;align-items:center;gap:0;background:color-mix(in srgb,var(--card) 92%,transparent);-webkit-backdrop-filter:saturate(1.6) blur(14px);backdrop-filter:saturate(1.6) blur(14px);border-top:1px solid var(--bd);padding:5px 6px calc(5px + env(safe-area-inset-bottom,0px))}
-nav button{flex:1 1 0;min-width:0;background:none;color:var(--mu);border-radius:16px;padding:7px 0 5px;font-size:11px;font-weight:600;letter-spacing:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px}
+nav button{flex:1 1 0;min-width:0;background:none;color:var(--mu);border-radius:16px;padding:7px 0 5px;font-size:12px;font-weight:600;letter-spacing:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px}
 nav button>span{display:block;max-width:100%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;line-height:1.2}
 nav button{transition:color .25s}nav button.on{color:var(--tc)}:root[data-theme="dark"] nav button.on{color:color-mix(in srgb,var(--tc) 50%,#fff)}
 nav button:not(.qab):is(:active,.prs){transform:none;filter:none}
@@ -108,7 +109,7 @@ nav.drag .hl{transition:none}
 #peek{position:fixed;left:0;right:0;bottom:0;z-index:4;overflow:hidden;pointer-events:none;background:var(--bg);will-change:transform}
 #peek>.view{max-width:1100px;margin:0 auto;padding:12px}
 nav button.qab,nav button.qab.on{flex:none;width:60px;height:60px;margin:-24px 6px 0;border-radius:50%;background:#007e2c;color:#fff;padding:0;justify-content:center;gap:0;box-shadow:0 8px 20px -4px #00a83a80;border:4px solid var(--bg)}
-nav button.qab b{font:600 28px/.9 var(--fd)}nav button.qab span{font-size:9px;font-weight:800;overflow:visible}
+nav button.qab b{font:600 28px/.9 var(--fd)}nav button.qab span{font-size:12px;font-weight:800;overflow:visible}
 
 /* ===== Toast ===== */
 #toast{position:fixed;z-index:30;left:50%;bottom:calc(92px + env(safe-area-inset-bottom,0px));transform:translate(-50%,16px);opacity:0;pointer-events:none;display:flex;align-items:center;gap:14px;max-width:calc(100vw - 32px);background:var(--tst);color:#fff;border-radius:18px;padding:10px 10px 10px 16px;font-size:14px;font-weight:600;box-shadow:0 10px 30px rgba(0,0,0,.25);transition:transform .22s cubic-bezier(.2,.8,.2,1),opacity .18s}
@@ -156,7 +157,7 @@ nav button.qab b{font:600 28px/.9 var(--fd)}nav button.qab span{font-size:9px;fo
 .snm{flex:1;min-width:0;display:flex;flex-direction:column}.snm b,.snm .mu{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.snm b{font-weight:600}
 .sright{flex:none;display:flex;flex-direction:column;align-items:flex-end;gap:3px}.sright b{font-weight:700}
 .dchip{font-size:12px;font-weight:600;padding:2px 9px;border-radius:999px;background:var(--fld);color:var(--mu);white-space:nowrap}
-.dchip.soon{background:color-mix(in srgb,#f27a12 15%,transparent);color:#ac570d}.dchip.late{background:color-mix(in srgb,var(--neg) 14%,transparent);color:var(--neg)}
+.dchip.soon{background:color-mix(in srgb,#f27a12 15%,transparent);color:#8f470a}.dchip.late{background:color-mix(in srgb,var(--neg) 14%,transparent);color:var(--negt)}
 :root[data-theme="dark"] .dchip.soon{color:#ffa24a}
 .spaid{flex:none;padding:6px 12px;font-size:13px}
 .subrow[open] summary{padding-bottom:6px}.sedit{padding:0 0 12px 52px}
@@ -165,7 +166,7 @@ nav button.qab b{font:600 28px/.9 var(--fd)}nav button.qab span{font-size:9px;fo
 /* ===== Accounts ===== */
 .asum .big{display:block;font:600 38px/1.1 var(--fd);margin:2px 0 4px}
 .aedit{padding:2px 0 12px}
-.dchip.up{background:color-mix(in srgb,#00a83a 14%,transparent);color:#007e2c}.dchip.down{background:color-mix(in srgb,var(--neg) 14%,transparent);color:var(--neg)}
+.dchip.up{background:color-mix(in srgb,#00a83a 14%,transparent);color:#006524}.dchip.down{background:color-mix(in srgb,var(--neg) 14%,transparent);color:var(--negt)}
 :root[data-theme="dark"] .dchip.up{color:#2fd36b}
 
 /* ===== Card color swatches ===== */
@@ -174,7 +175,7 @@ nav button.qab b{font:600 28px/.9 var(--fd)}nav button.qab span{font-size:9px;fo
 
 /* ===== Greeting, confetti, icons ===== */
 .view>.hello{grid-column:1/-1;display:flex;justify-content:space-between;align-items:center;gap:10px;margin:4px 4px -2px}
-.hello b{font:600 25px/1.2 var(--fd)}.hello span{flex:none;font-size:13px;font-weight:800;color:var(--pt);background:color-mix(in srgb,var(--pc) 13%,transparent);padding:5px 12px;border-radius:99px}
+.hello b{font:600 25px/1.2 var(--fd)}.hello span{flex:none;font-size:13px;font-weight:800;color:var(--pt);background:color-mix(in srgb,var(--pc) 4%,transparent);padding:5px 12px;border-radius:99px}
 .ic{display:inline-block;vertical-align:-2px}
 .confetti{position:fixed;inset:0;pointer-events:none;z-index:40;overflow:hidden}.confetti i{position:absolute;top:-20px;animation:fall linear forwards}
 @keyframes fall{to{transform:translate(var(--dx),105vh) rotate(var(--r))}}
@@ -207,7 +208,18 @@ body.dragmode{user-select:none;-webkit-user-select:none;cursor:grabbing}
 .view,#peek>.view{grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr))}
 @media(max-width:380px){.top .tt{padding:0 56px 0 8px}}
 @media(max-width:380px){.row:not(.ed) input[type=number]{flex:0 1 auto;min-width:0}} /* item rows keep the amount full width; their text field gives way instead */
-</style></head><body><header class="top"><span class="tt"><svg class="logo" viewBox="0 0 32 32" width="26" height="26" aria-hidden="true"><circle cx="16" cy="16" r="15" fill="#00a83a"/><circle cx="16" cy="16" r="12.2" fill="#dcf8e5"/><circle cx="16" cy="16" r="10.6" fill="#2fd36b"/><path d="M16 6v20M6 16h20M8.6 8.6l14.8 14.8M23.4 8.6 8.6 23.4" stroke="#dcf8e5" stroke-width="1.7" stroke-linecap="round"/><circle cx="16" cy="16" r="2.2" fill="#dcf8e5"/></svg><span><span class="jz">Big Minty</span> Finances <span class="ver">v0.36.1</span></span></span><button id="gear" class="gear" aria-label="Settings" data-a="gear"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.820l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.830-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg></button></header><div class="vclip"><main id="app" class="view"></main></div><nav id="nav"></nav><div id="toast" role="status" aria-live="polite"></div><div id="dlg" hidden></div>
+
+/* Touch targets (Connie, 2026-12-21): buttons, fields and handles at least 48 px, Android's size. The paycheck dots
+   stay 32 px; the arrows next to them move between paychecks too. */
+button:not(.dots button),input:not([type=checkbox]):not([type=radio]):not([type=date]),select{min-height:48px}
+button:not(.dots button):not(nav button){min-width:48px}
+summary{min-height:48px}
+.gear{width:48px;height:48px;bottom:3px;right:6px}
+.pctop>button{width:48px;height:48px}
+.dh{min-width:48px;min-height:48px;display:inline-flex;align-items:center;justify-content:center}
+.dt:focus-within{outline:2px solid var(--fr)!important;outline-offset:2px;box-shadow:0 0 0 2px var(--fh)!important}
+label.dt{min-height:48px}
+</style></head><body><header class="top"><span class="tt"><svg class="logo" viewBox="0 0 32 32" width="26" height="26" aria-hidden="true"><circle cx="16" cy="16" r="15" fill="#00a83a"/><circle cx="16" cy="16" r="12.2" fill="#dcf8e5"/><circle cx="16" cy="16" r="10.6" fill="#2fd36b"/><path d="M16 6v20M6 16h20M8.6 8.6l14.8 14.8M23.4 8.6 8.6 23.4" stroke="#dcf8e5" stroke-width="1.7" stroke-linecap="round"/><circle cx="16" cy="16" r="2.2" fill="#dcf8e5"/></svg><span><span class="jz">Big Minty</span> Finances <span class="ver">v0.37.0</span></span></span><button id="gear" class="gear" aria-label="Settings" data-a="gear"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.820l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.830-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg></button></header><div class="vclip"><main id="app" class="view"></main></div><nav id="nav"></nav><div id="toast" role="status" aria-live="polite"></div><div id="dlg" hidden></div>
 <script src="feedback.js"></script>
 <script src="sync.js"></script>
 <script src="guard.js"></script>
@@ -395,7 +407,7 @@ const IM=p=>`<span class="cur">${I(p,'number')}</span>`; // money box with a fix
 const C=p=>`<input type="checkbox" ${get(p)?'checked':''} data-p="${p}" data-t="b">`;
 const ICX='<svg class="ic" viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M4 4l8 8M12 4l-8 8" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>',ICK='<svg class="ic" viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M3 8.5l3.2 3L13 4.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>',ARR=up=>`<svg class="ic" viewBox="0 0 12 12" width="11" height="11" aria-hidden="true"><path d="${up?'M6 2l4.5 7h-9z':'M6 10L1.5 3h9z'}" fill="currentColor"/></svg>`;
 const X=(p,i,label=ICX)=>`<button class="x${label==ICX?'':' xt'}" data-a="del" data-p="${p}" data-i="${i}"${label==ICX?' aria-label="Delete"':''}>${label}</button>`;
-const DH=`<span class="dh" title="Drag to reorder"><svg viewBox="0 0 10 16" width="10" height="16" aria-hidden="true"><g fill="currentColor"><circle cx="2.5" cy="3" r="1.5"/><circle cx="7.5" cy="3" r="1.5"/><circle cx="2.5" cy="8" r="1.5"/><circle cx="7.5" cy="8" r="1.5"/><circle cx="2.5" cy="13" r="1.5"/><circle cx="7.5" cy="13" r="1.5"/></g></svg></span>`;
+const DH=`<span class="dh" title="Drag to reorder" role="button" tabindex="0" aria-label="Move this row: up and down arrow keys"><svg viewBox="0 0 10 16" width="10" height="16" aria-hidden="true"><g fill="currentColor"><circle cx="2.5" cy="3" r="1.5"/><circle cx="7.5" cy="3" r="1.5"/><circle cx="2.5" cy="8" r="1.5"/><circle cx="7.5" cy="8" r="1.5"/><circle cx="2.5" cy="13" r="1.5"/><circle cx="7.5" cy="13" r="1.5"/></g></svg></span>`;
 const opts=(list,sel)=>list.map((k,i)=>`<option value="${i}" ${sel==i?'selected':''}>${esc(k.n)}</option>`).join('');
 const lines=a=>a.map(([n,v,x])=>`<div class="ln"><span>${esc(n)}</span><b class="${x||''}">${v}</b></div>`).join('');
 const recent=(a,def='—')=>a.slice(-5).reverse().map(t=>`<div class="ln"><span>${fd(t.d)} · ${esc(t.t||def)}</span><b>${$$(num(t.a))}</b></div>`).join('');
@@ -415,7 +427,7 @@ function addTx(pre,list,o={}){const x=readTx(pre);if(!x)return;if(o.sign)x.a=o.s
 
 // Paycheck switcher shown at the top of Home / Budget / Categories / Add
 function SEG(){const c=S.checks[K],last=K==S.checks.length-1,e=new Date(chkEnd(K)+'T00:00');e.setDate(e.getDate()-1); // window ends the day before the next check
- return `<div class="pcb"><div class="pctop"><button ${K?'':'disabled'} data-a="chk" data-k="${K-1}">‹</button><div class="pct"><b>Paycheck ${K+1}</b><span>${fd(c.date)} – ${fd(iso(e))}</span></div><button ${last?'data-a="next"':`data-a="chk" data-k="${K+1}"`}>${last?'+':'›'}</button></div><div class="dots">${S.checks.map((x,i)=>`<button class="${i==K?'on':''}" style="background:${pgrad(i)}" data-a="chk" data-k="${i}">${i+1}</button>`).join('')}</div></div>`}
+ return `<div class="pcb"><div class="pctop"><button ${K?'':'disabled'} data-a="chk" data-k="${K-1}" aria-label="Previous paycheck">‹</button><div class="pct"><b>Paycheck ${K+1}</b><span>${fd(c.date)} – ${fd(iso(e))}</span></div><button ${last?'data-a="next" aria-label="Start the next paycheck"':`data-a="chk" data-k="${K+1}" aria-label="Next paycheck"`}>${last?'+':'›'}</button></div><div class="dots">${S.checks.map((x,i)=>`<button class="${i==K?'on':''}" style="background:${pgrad(i)}" data-a="chk" data-k="${i}" aria-label="Paycheck ${i+1}, ${fd(x.date)}"${i==K?' aria-current="true"':''}>${i+1}</button>`).join('')}</div></div>`}
 
 // Warning card: subscriptions due during the current paycheck
 function subWarn(){const c=S.checks[K],L=[];
@@ -453,7 +465,7 @@ function vHome(){
  return hello()+(S.set.welcome?welcome():'')+bkNag()+SEG()+`<button class="x delchk" data-a="delChk">Delete this paycheck</button>`+subWarn()
  +tilesRow(c,r,toPay)+`
  <div class="card wide"><h3><span>Where this paycheck goes</span></h3><div class="bp"><div><span class="mu">Budget</span>${N(r.budget)}</div><div><span class="mu">Planned</span>${N(r.exp)}</div></div>${pieSvg(c,r)}</div>
- <div class="card"><div class="sec">50 / 30 / 20</div>${G.map(g=>{const t=r.inc*TG[g],a=r.by[g];return `<div class="ln"><span>${g}</span><b class="${a>t?'neg':''}">${$$(a)} / ${$$(t)}</b></div>${bar(t?a/t*100:0,a>t)}`}).join('')}</div>
+ <div class="card"><div class="sec">50 / 30 / 20</div>${G.map(g=>{const t=r.inc*TG[g],a=r.by[g];return `<div class="ln"><span>${g}</span><b class="${a>t?'neg':''}">${$$(a)} / ${$$(t)}</b></div>${bar(t?a/t*100:0,a>t)}${a>t?`<div class="ovr neg">Over by ${$$(a-t)}</div>`:''}`}).join('')}</div>
  <div class="card"><div class="sec">Left to spend</div>${c.cats.map(k=>{const rem=k.b-spent(k);return `<div class="ln"><span>${esc(k.n)}</span><b class="${cl(rem)}">${$$(rem)}</b></div>${rbar(k.b,rem)}`}).join('')}</div>
  <div class="card g2"><div><div class="sec">Still to pay</div>${lines(un.map(i=>[i.n,$$(i.a)]).concat(due))||`<span class="pos b">All paid ${ICK}</span>`}</div><div><div class="sec">Accounts</div>${lines(S.acc.map(a=>[a.n,$$(accTot(a))]))}<div class="sec" style="margin-top:10px">Credit available</div>${lines(S.cards.map(k=>[k.n,$$(cAvail(k))]))}</div></div>`}
 
@@ -620,7 +632,7 @@ function vLog(g){const c=g.c,r=calc(c),tp=sum(g.tp,x=>x[1]);
  ${k('Take-home pay',c.net)}${k('Extra income',r.ex)}${k('Prev. rollover',c.prev)}${k('Adjustments',c.adj)}<hr style="border:0;border-top:1px solid var(--bd)">
  <div class="k"><span>Final budget</span>${N(r.budget)}</div><div class="k"><span>Expenses</span>${N(r.exp)}</div><div class="k"><span>Already paid</span>${N(r.paid,'','span')}</div><div class="k"><span>Rollover</span>${N(r.roll,cl(r.roll))}</div></div>
  <div class="card wide"><h3><span>Where this paycheck went</span></h3>${pieSvg(c,r)}</div>
- <div class="card"><div class="sec">50 / 30 / 20</div>${lines(G.map(x=>[x,$$(r.by[x])+' / '+$$(r.inc*TG[x]),r.by[x]>r.inc*TG[x]?'neg':'']))}${g.tp.length?`<div class="sec" style="margin-top:12px">Still to pay</div>${lines(g.tp.map(x=>[x[0],P(x[1])]))}`:''}</div>`;
+ <div class="card"><div class="sec">50 / 30 / 20</div>${lines(G.map(x=>{const t=r.inc*TG[x],a=r.by[x];return [x,$$(a)+' / '+$$(t)+(a>t?' · over by '+$$(a-t):''),a>t?'neg':'']}))}${g.tp.length?`<div class="sec" style="margin-top:12px">Still to pay</div>${lines(g.tp.map(x=>[x[0],P(x[1])]))}`:''}</div>`;
  if(c.ded.length)h+=`<div class="card"><h3><span>Payroll deductions</span><span>${$$(dsum(c,true)+dsum(c,false))}</span></h3>${[true,false].map(pre=>{const L=c.ded.filter(d=>!!d.pre==pre);return L.length?`<div class="sec" style="margin-top:6px">${pre?'Pre-tax':'Post-tax'}</div>${lines(L.map(d=>[(d.n||'Untitled')+(d.m?` (${num(d.a)}${d.m=='g'||d.pre?'% of gross':'% of post-tax'})`:''),P(dAmt(c,d))]))}`:''}).join('')}</div>`;
  if((c.extraTx||[]).length)h+=`<div class="card">${incHead(c)}${c.extraTx.map(tx).join('')}</div>`;
  G.forEach(x=>{const L=c.items.filter(i=>i.g==x);if(L.length)h+=`<div class="card"><h3><span>${x}</span><span>${$$(r.by[x])}</span></h3>${L.map(item).join('')}</div>`});
@@ -778,7 +790,9 @@ function confetti(){toast('Everything is paid. Nice!');if(matchMedia('(prefers-r
  document.body.appendChild(box);setTimeout(()=>box.remove(),3200)}
 // Celebrate only when checking something off takes "Still to pay" to zero
 function checkCelebrate(){const k=K,c=S.checks[k];if(!c)return;const tp=Math.round(toPayOf(k).tot*100),pd=Math.round(calc(c).paid*100),pv=PP[k];PP[k]={tp,pd};if(pv&&pv.tp>0&&tp==0&&pd>pv.pd)setTimeout(confetti,80)}
+// Redraw. Afterwards: every field gets a name (nameFields), and the control that had focus gets it back.
 function R(){const de=document.documentElement,th=S.set.theme||'system';de.dataset.theme=themeOf(th);dnTimer();
+ const FA=document.activeElement,FK=FA&&FA!=document.body?(FA.id?'#'+CSS.escape(FA.id):[...FA.attributes].filter(x=>x.name.startsWith('data-')).map(x=>`[${x.name}="${CSS.escape(x.value)}"]`).join('')):'';
  K=Math.max(0,Math.min(K,S.checks.length-1));
  const pp=['home','budget','cats','quick'].includes(T)?PCOL[K%PCOL.length]:(TC[T]||TC.home);de.style.setProperty('--pc',pp[0]);de.style.setProperty('--pc2',pp[1]);de.style.setProperty('--pt',inkTx(pp[0]));
  if(T!='more')LV=null;
@@ -787,7 +801,19 @@ function R(){const de=document.documentElement,th=S.set.theme||'system';de.datas
  document.getElementById('gear').classList.toggle('on',T=='more');
  const nb=t=>t[0]=='quick'?`<button class="qab ${T=='quick'?'on':''}"${T=='quick'?' aria-current="page"':''} data-a="tab" data-id="quick" aria-label="Add spending or income"><b>+</b><span>Add</span></button>`:`<button class="${T==t[0]?'on':''}"${T==t[0]?' aria-current="page"':''} style="--tc:${t[4]}" data-a="tab" data-id="${t[0]}"><svg class="ni" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICON[t[0]]}</svg><span>${t[2]}</span></button>`,qi=TABS.findIndex(t=>t[0]=='quick');
  patch(document.getElementById('nav'),`<i class="hl" aria-hidden="true"></i><div class="nh">${TABS.slice(0,qi).map(nb).join('')}</div>${nb(TABS[qi])}<div class="nh">${TABS.slice(qi+1).map(nb).join('')}</div>`);
- placeHL(T);if(!full)countUp();checkCelebrate();navSync()}
+ placeHL(T);if(!full)countUp();checkCelebrate();navSync();nameFields();
+ if(FK&&!FA.isConnected){const n=document.querySelector(FA.tagName.toLowerCase()+FK);n&&n.focus({preventScroll:true})}}
+// Fields drawn without a label get one from their row: the row's own words ("Take-home %"), else what the field is
+// for and the row's name ("Amount for Rent"), so a screen reader says more than "edit text".
+function nameFields(){document.querySelectorAll('#app input:not([type=hidden]):not([aria-label]),#app select:not([aria-label])').forEach(el=>{
+ if(el.placeholder||(el.labels&&[...el.labels].some(l=>l.textContent.trim()&&!l.classList.contains('dt'))))return;
+ const row=el.closest('.row,.ln,label')||el.parentElement;
+ let words=[...row.querySelectorAll('span,b,.mu')].filter(x=>!x.contains(el)&&!x.querySelector('input,select,svg')&&x.textContent.trim()&&!x.closest('.dt,.cur,.tag')&&!x.matches('.tag')).map(x=>x.textContent.trim())[0];
+ // "Rate / Hours" over two fields: each field gets its own part
+ const mine=[...row.querySelectorAll('input:not([type=hidden]):not([type=checkbox]):not([type=date]),select')];if(words&&words.includes(' / ')&&mine.length>1){const parts=words.split(' / ');if(parts.length==mine.length)words=parts[mine.indexOf(el)]}
+ const kind=el.type=='date'?'Date':el.type=='checkbox'?'Paid':el.dataset.m||el.type=='number'?'Amount':el.tagName=='SELECT'?'Choice':'Name';
+ const nm=[...row.querySelectorAll('input')].find(x=>x!==el&&x.dataset.t=='s'&&x.type!='date'&&x.value);
+ el.setAttribute('aria-label',kind=='Name'&&!words?'Name':words&&!nm?words:nm?kind+' for '+nm.value:words||kind)})}
 // ---- Nav highlight: place the pill on tab `a`, or part-way (p = 0..1) toward tab `b` while swiping ----
 function hlBox(id){const nav=document.getElementById('nav'),b=nav.querySelector(`button[data-id="${id}"]`);if(!b)return null;const n=nav.getBoundingClientRect(),br=b.getBoundingClientRect(),q=id=='quick',ic=b.querySelector('.ni'),r=ic?ic.getBoundingClientRect():br;
  // Pill hugs the icon: up to 48px wide (never wider than the slot) and 30px tall, centred on the icon
@@ -864,6 +890,13 @@ const rmPeek=()=>{const p=document.getElementById('peek');if(p)p.remove()};
   setTimeout(()=>{m.style.transition='none';m.style.transform='';T=to;R();scrollTo(0,0);m.style.willChange='';requestAnimationFrame(()=>{rmPeek();m.style.transition='';busy=false})},dur)};
  document.addEventListener('touchend',end,{passive:true});document.addEventListener('touchcancel',end,{passive:true});
 })();
+// ---- Quick add: Enter in its boxes adds the entry, the same as the Add button ----
+document.addEventListener('keydown',e=>{if(e.key!='Enter'||e.isComposing||e.target.tagName!='INPUT')return;const c=e.target.closest('.card');const b=c&&c.querySelector('[data-a="addQ"]');if(!b)return;e.preventDefault();b.click()});
+// ---- Keyboard reorder: on a focused handle, the up and down arrow keys swap the row with the one above or below ----
+document.addEventListener('keydown',e=>{if(e.key!='ArrowUp'&&e.key!='ArrowDown')return;const h=e.target.closest?.('.dh');if(!h)return;
+ const row=h.closest('[data-dl]');if(!row)return;e.preventDefault();const key=row.dataset.dl,ss=[...row.parentElement.children].filter(x=>x.dataset.dl==key),k=ss.indexOf(row),o=ss[k+(e.key=='ArrowUp'?-1:1)];if(!o)return;
+ const a=get(key),i=+row.dataset.di,j=+o.dataset.di;[a[i],a[j]]=[a[j],a[i]];save();R();
+ const n=document.querySelector(`[data-dl="${CSS.escape(key)}"][data-di="${j}"] .dh`);if(n)n.focus();window.Feedback&&Feedback.hap('tick')});
 // ---- Drag to reorder (handle on each row with data-dl = list path, data-di = index) ----
 // Touch: press and hold the handle (HOLD ms, finger still) to pick a row up, so a scroll that starts on the dots just scrolls.
 // Mouse: picks up at once.
