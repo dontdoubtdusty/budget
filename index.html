@@ -16,11 +16,12 @@
 <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@500;600;700;800&display=swap" rel="stylesheet">
 <style>
 /* ===== Theme ===== */
-:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);color-scheme:light;--bg:#f2fbf5;--card:#fff;--fld:#e6f6eb;--tx:#0d281a;--mu:#507361;--ac:#007e2c;--bd:#d4f0de;--neg:#e8295b;--wn:#f08c00;--pc:#ac570d;--pc2:#ca2c37;--brand:#007e2c;--gl:10%;--tst:#0d281a;--sh:0 1px 2px rgba(10,70,35,.05),0 10px 24px -14px rgba(10,70,35,.22);--fast:.16s;--fd:'Fredoka','Nunito',system-ui,sans-serif;--bounce:cubic-bezier(.34,1.56,.64,1)}
-:root[data-theme="dark"]{color-scheme:dark;--bg:#111b17;--card:#1a2623;--fld:#23322d;--tx:#f0faf3;--mu:#7fa391;--ac:#2fd36b;--bd:#2a3e38;--neg:#ff5c85;--wn:#ffb020;--brand:#2fd36b;--sh:0 10px 24px -16px rgba(0,0,0,.7);--gl:20%;--tst:#2a3e38}
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);color-scheme:light;--bg:#f2fbf5;--card:#fff;--fld:#e6f6eb;--tx:#0d281a;--mu:#507361;--ac:#007e2c;--bd:#d4f0de;--neg:#e8295b;--wn:#f08c00;--pc:#ac570d;--pc2:#ca2c37;--pt:#ac570d;--brand:#007e2c;--gl:10%;--tst:#0d281a;--sh:0 1px 2px rgba(10,70,35,.05),0 10px 24px -14px rgba(10,70,35,.22);--fast:.16s;--fd:'Fredoka','Nunito',system-ui,sans-serif;--bounce:cubic-bezier(.34,1.56,.64,1)}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#111b17;--card:#1a2623;--fld:#23322d;--tx:#f0faf3;--mu:#7fa391;--ac:#2fd36b;--bd:#2a3e38;--neg:#ff5c85;--wn:#ffb020;--brand:#2fd36b;--pt:#ffa24a;--sh:0 10px 24px -16px rgba(0,0,0,.7);--gl:20%;--tst:#2a3e38}
 /* Big apps palette block: copied whole from claude/kit/mobile/big-apps-colors.md in the GitHub root */
-:root{--hR:#ca2c37;--hO:#ac570d;--hY:#7a5a00;--hG:#007e2c;--hB:#1d68d3;--hV:#7b2ff0;--sR:#ff6b6b;--sO:#ffa24a;--sY:#ffd43b;--sG:#2fd36b;--sB:#4a9bff;--sV:#a66bff;--dn:#3d4651}
-:root[data-theme="dark"]{--dn:#c9d1da}
+:root{--hR:#ca2c37;--hO:#ac570d;--hY:#7a5a00;--hG:#007e2c;--hB:#1d68d3;--hV:#7b2ff0;--sR:#ff6b6b;--sO:#ffa24a;--sY:#ffd43b;--sG:#2fd36b;--sB:#4a9bff;--sV:#a66bff;--dn:#3d4651;--fr:#3d4651;--fh:#ffffff;--tR:#ca2c37;--tO:#ac570d;--tY:#7a5a00;--tG:#007e2c;--tB:#1d68d3;--tV:#7b2ff0}
+:root[data-theme="dark"]{--dn:#c9d1da;--fr:#c9d1da;--fh:#171b20;--tR:#ff6b6b;--tO:#ffa24a;--tY:#ffd43b;--tG:#2fd36b;--tB:#4a9bff;--tV:#a66bff}
+:focus-visible{outline:2px solid var(--fr)!important;outline-offset:2px;box-shadow:0 0 0 2px var(--fh)!important}
 :root[data-theme="dark"] .card{box-shadow:inset 0 1px 0 rgba(255,255,255,.05),var(--sh)}:root[data-theme="dark"] .bp div,:root[data-theme="dark"] .ssum .stot div{background:color-mix(in srgb,var(--pc) 14%,var(--card))}
 
 /* ===== Base ===== */
@@ -41,7 +42,7 @@ summary{cursor:pointer;list-style:none}summary::-webkit-details-marker{display:n
 /* ===== Cards & rows ===== */
 .card,.tile{border-radius:22px;box-shadow:var(--sh)}
 .card{background:var(--card);border:1px solid var(--bd);padding:16px}
-.view>.card{background-image:linear-gradient(90deg,var(--pc),var(--pc2));background-size:100% 5px;background-repeat:no-repeat;background-origin:border-box;padding-top:19px}.card h2{color:var(--pc)}
+.view>.card{background-image:linear-gradient(90deg,var(--pc),var(--pc2));background-size:100% 5px;background-repeat:no-repeat;background-origin:border-box;padding-top:19px}.card h2{color:var(--pt)}
 .row{display:flex;gap:8px;align-items:center;margin:2px 0;min-height:38px}.row>*{min-width:0}.row>.mu{flex:none}
 .k{display:flex;justify-content:space-between;padding:3px 0}
 .ln{display:flex;justify-content:space-between;gap:8px;font-size:14px;padding:3px 0}.ln span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.ln b{font-weight:600;white-space:nowrap}
@@ -49,7 +50,7 @@ summary{cursor:pointer;list-style:none}summary::-webkit-details-marker{display:n
 @media(max-width:520px){.g2{grid-template-columns:minmax(0,1fr);gap:16px}.g2>*+*{border-top:1px solid var(--bd);padding-top:14px}}
 .cur{position:relative;flex:none;display:flex}.row .cur input[type=number]{padding-left:18px}.cur::before{content:'$';position:absolute;left:8px;top:50%;transform:translateY(-50%);color:var(--mu);pointer-events:none}
 .ro{flex:1;padding:7px 8px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.ro.a{flex:none;width:90px;text-align:right}
-.tag{flex:none;font-size:10px;font-weight:800;letter-spacing:.4px;color:#7b2ff0;background:color-mix(in srgb,#7b2ff0 14%,transparent);border-radius:99px;padding:3px 8px}
+.tag{flex:none;font-size:10px;font-weight:800;letter-spacing:.4px;color:var(--tV);background:color-mix(in srgb,#7b2ff0 14%,transparent);border-radius:99px;padding:3px 8px}
 .tag.debt{color:#e8295b;background:color-mix(in srgb,#e8295b 14%,transparent)}.tag.sub{color:#1d68d3;background:color-mix(in srgb,#1f6fe0 14%,transparent)}
 .bar{height:8px;background:var(--fld);border-radius:99px;overflow:hidden}.bar i{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,var(--pc),var(--pc2));transition:width .35s cubic-bezier(.2,.8,.2,1)}
 .bang{display:inline-flex;align-items:center;justify-content:center;width:18px;height:18px;margin-right:6px;border-radius:50%;background:var(--wn);color:#fff;font-weight:800;font-size:12px;line-height:1}
@@ -58,7 +59,7 @@ summary{cursor:pointer;list-style:none}summary::-webkit-details-marker{display:n
 input[type=text],input[type=email],input[type=password],input[type=number],input[type=date],textarea,select{width:100%;padding:9px 10px;border:1px solid transparent;border-radius:12px;background:var(--fld);color:var(--tx);font:inherit;transition:border-color var(--fast),background var(--fast)}
 .row input[type=text],.row input[type=number],.row input[type=date],.row select{padding:7px 8px}
 input.a,input[type=number]{width:90px;flex:none;text-align:right}input[type=number]{-moz-appearance:textfield;appearance:textfield}input[type=number]::-webkit-inner-spin-button,input[type=number]::-webkit-outer-spin-button{-webkit-appearance:none;margin:0}
-input:focus,select:focus,textarea:focus{outline:none;border-color:color-mix(in srgb,var(--pc) 60%,transparent);background:var(--card);box-shadow:0 0 0 3px color-mix(in srgb,var(--pc) 18%,transparent)}
+input:focus,select:focus,textarea:focus{border-color:color-mix(in srgb,var(--pc) 60%,transparent);background:var(--card)}
 textarea{height:140px;font:12px ui-monospace,monospace}
 .dt{position:relative;display:inline-flex;align-items:center;justify-content:center;width:62px;flex:none;padding:7px 4px;border:1px solid transparent;border-radius:10px;background:var(--fld);color:var(--tx);cursor:pointer;white-space:nowrap;font:inherit;font-size:14px}.dt input{position:absolute;inset:0;width:100%;height:100%;opacity:0;padding:0;border:0;margin:0;cursor:pointer}
 /* Read mode: list rows look like plain text until you tap a field */
@@ -106,7 +107,7 @@ nav.drag .hl{transition:none}
 /* Neighbouring tab shown beside the current one while swiping */
 #peek{position:fixed;left:0;right:0;bottom:0;z-index:4;overflow:hidden;pointer-events:none;background:var(--bg);will-change:transform}
 #peek>.view{max-width:1100px;margin:0 auto;padding:12px}
-nav button.qab,nav button.qab.on{flex:none;width:60px;height:60px;margin:-24px 6px 0;border-radius:50%;background:linear-gradient(135deg,#007e2c,#00a83a);color:#fff;padding:0;justify-content:center;gap:0;box-shadow:0 8px 20px -4px #00a83a80;border:4px solid var(--bg)}
+nav button.qab,nav button.qab.on{flex:none;width:60px;height:60px;margin:-24px 6px 0;border-radius:50%;background:#007e2c;color:#fff;padding:0;justify-content:center;gap:0;box-shadow:0 8px 20px -4px #00a83a80;border:4px solid var(--bg)}
 nav button.qab b{font:600 28px/.9 var(--fd)}nav button.qab span{font-size:9px;font-weight:800;overflow:visible}
 
 /* ===== Toast ===== */
@@ -126,8 +127,8 @@ nav button.qab b{font:600 28px/.9 var(--fd)}nav button.qab span{font-size:9px;fo
 
 /* ===== Home tiles & donut ===== */
 .tiles{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.tile{position:relative;overflow:hidden;padding:14px 16px;min-width:0;color:#fff;transition:background .3s}.tile .mu{font-size:12px;color:#ffffffd9;font-weight:500}.tile b{display:block;font:600 27px/1.15 var(--fd);white-space:nowrap;margin-top:2px}
-.tile.good{background:linear-gradient(135deg,#00a83a,#007e2c)}.tile.bad{background:linear-gradient(135deg,#ff5c85,#e8295b)}.tile.zero{background:linear-gradient(135deg,#6b7a8c,#4f5d6e)}.tile.due{background:linear-gradient(135deg,#f27a12,#ac570d)}.tile.bud{background:linear-gradient(135deg,#1f6fe0,#1d68d3)}.tile.full{grid-column:1/-1}.tile.hold{background:linear-gradient(135deg,#4f5d6e,#1f252d);box-shadow:var(--sh),inset 0 0 0 1px #ffffff26}
+.tile{position:relative;overflow:hidden;padding:14px 16px;min-width:0;color:#fff;transition:background .3s}.tile .mu{font-size:12px;color:#fff;font-weight:500}.tile b{display:block;font:600 27px/1.15 var(--fd);white-space:nowrap;margin-top:2px}
+.tile.good{background:#007e2c}.tile.bad{background:#ca2c37}.tile.zero{background:#4f5d6e}.tile.due{background:#ac570d}.tile.bud{background:#1d68d3}.tile.full{grid-column:1/-1}.tile.hold{background:linear-gradient(135deg,#4f5d6e,#1f252d);box-shadow:var(--sh),inset 0 0 0 1px #ffffff26}
 @media(min-width:760px){.tiles{grid-template-columns:repeat(4,minmax(0,1fr))}}
 .bp{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:0 0 14px}.bp div{background:color-mix(in srgb,var(--pc) 8%,var(--card));border:0;border-radius:16px;padding:10px 14px}.bp b{display:block;font:600 21px/1.2 var(--fd)}
 .pie{display:flex;gap:18px;align-items:center;max-width:620px;margin:0 auto}.pie svg{width:156px;flex:none}
@@ -173,14 +174,14 @@ nav button.qab b{font:600 28px/.9 var(--fd)}nav button.qab span{font-size:9px;fo
 
 /* ===== Greeting, confetti, icons ===== */
 .view>.hello{grid-column:1/-1;display:flex;justify-content:space-between;align-items:center;gap:10px;margin:4px 4px -2px}
-.hello b{font:600 25px/1.2 var(--fd)}.hello span{flex:none;font-size:13px;font-weight:800;color:var(--pc);background:color-mix(in srgb,var(--pc) 13%,transparent);padding:5px 12px;border-radius:99px}
+.hello b{font:600 25px/1.2 var(--fd)}.hello span{flex:none;font-size:13px;font-weight:800;color:var(--pt);background:color-mix(in srgb,var(--pc) 13%,transparent);padding:5px 12px;border-radius:99px}
 .ic{display:inline-block;vertical-align:-2px}
 .confetti{position:fixed;inset:0;pointer-events:none;z-index:40;overflow:hidden}.confetti i{position:absolute;top:-20px;animation:fall linear forwards}
 @keyframes fall{to{transform:translate(var(--dx),105vh) rotate(var(--r))}}
 
 /* ===== Drag to reorder ===== */
 .dh{flex:none;display:flex;align-items:center;justify-content:center;width:22px;height:34px;margin-left:-6px;color:var(--mu);opacity:.45;cursor:grab;touch-action:pan-y;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}.dh:is(:active,.prs){cursor:grabbing}
-.dragging{position:relative;z-index:20;background:var(--card);border-radius:10px;box-shadow:0 10px 24px rgba(16,24,40,.18),0 0 0 1px var(--bd);transition:box-shadow .15s}.dragging .dh{opacity:1;color:var(--pc)}
+.dragging{position:relative;z-index:20;background:var(--card);border-radius:10px;box-shadow:0 10px 24px rgba(16,24,40,.18),0 0 0 1px var(--bd);transition:box-shadow .15s}.dragging .dh{opacity:1;color:var(--pt)}
 body.dragmode{user-select:none;-webkit-user-select:none;cursor:grabbing}
 
 /* ===== Popup (choice dialog) ===== */
@@ -206,7 +207,7 @@ body.dragmode{user-select:none;-webkit-user-select:none;cursor:grabbing}
 .view,#peek>.view{grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr))}
 @media(max-width:380px){.top .tt{padding:0 56px 0 8px}}
 @media(max-width:380px){.row:not(.ed) input[type=number]{flex:0 1 auto;min-width:0}} /* item rows keep the amount full width; their text field gives way instead */
-</style></head><body><header class="top"><span class="tt"><svg class="logo" viewBox="0 0 32 32" width="26" height="26" aria-hidden="true"><circle cx="16" cy="16" r="15" fill="#00a83a"/><circle cx="16" cy="16" r="12.2" fill="#dcf8e5"/><circle cx="16" cy="16" r="10.6" fill="#2fd36b"/><path d="M16 6v20M6 16h20M8.6 8.6l14.8 14.8M23.4 8.6 8.6 23.4" stroke="#dcf8e5" stroke-width="1.7" stroke-linecap="round"/><circle cx="16" cy="16" r="2.2" fill="#dcf8e5"/></svg><span><span class="jz">Big Minty</span> Finances <span class="ver">v0.36.0</span></span></span><button id="gear" class="gear" aria-label="Settings" data-a="gear"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.820l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.830-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg></button></header><div class="vclip"><main id="app" class="view"></main></div><nav id="nav"></nav><div id="toast" role="status" aria-live="polite"></div><div id="dlg" hidden></div>
+</style></head><body><header class="top"><span class="tt"><svg class="logo" viewBox="0 0 32 32" width="26" height="26" aria-hidden="true"><circle cx="16" cy="16" r="15" fill="#00a83a"/><circle cx="16" cy="16" r="12.2" fill="#dcf8e5"/><circle cx="16" cy="16" r="10.6" fill="#2fd36b"/><path d="M16 6v20M6 16h20M8.6 8.6l14.8 14.8M23.4 8.6 8.6 23.4" stroke="#dcf8e5" stroke-width="1.7" stroke-linecap="round"/><circle cx="16" cy="16" r="2.2" fill="#dcf8e5"/></svg><span><span class="jz">Big Minty</span> Finances <span class="ver">v0.36.1</span></span></span><button id="gear" class="gear" aria-label="Settings" data-a="gear"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.820l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.830-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg></button></header><div class="vclip"><main id="app" class="view"></main></div><nav id="nav"></nav><div id="toast" role="status" aria-live="polite"></div><div id="dlg" hidden></div>
 <script src="feedback.js"></script>
 <script src="sync.js"></script>
 <script src="guard.js"></script>
@@ -779,7 +780,7 @@ function confetti(){toast('Everything is paid. Nice!');if(matchMedia('(prefers-r
 function checkCelebrate(){const k=K,c=S.checks[k];if(!c)return;const tp=Math.round(toPayOf(k).tot*100),pd=Math.round(calc(c).paid*100),pv=PP[k];PP[k]={tp,pd};if(pv&&pv.tp>0&&tp==0&&pd>pv.pd)setTimeout(confetti,80)}
 function R(){const de=document.documentElement,th=S.set.theme||'system';de.dataset.theme=themeOf(th);dnTimer();
  K=Math.max(0,Math.min(K,S.checks.length-1));
- const pp=['home','budget','cats','quick'].includes(T)?PCOL[K%PCOL.length]:(TC[T]||TC.home);de.style.setProperty('--pc',pp[0]);de.style.setProperty('--pc2',pp[1]);
+ const pp=['home','budget','cats','quick'].includes(T)?PCOL[K%PCOL.length]:(TC[T]||TC.home);de.style.setProperty('--pc',pp[0]);de.style.setProperty('--pc2',pp[1]);de.style.setProperty('--pt',inkTx(pp[0]));
  if(T!='more')LV=null;
  const key=T+'|'+K+'|'+(LV||''),full=key!==RK;RK=key;NA=[];
  patch(APP(),(T=='more'?SETTINGS:TABS.find(t=>t[0]==T))[3](),full);
@@ -833,13 +834,15 @@ function goTab(id){if(id==T){scrollTo({top:0,behavior:'smooth'});return}const o=
 const SWIPE=()=>TABS.filter(x=>x[0]!='quick');
 function nbr(dir){const SW=SWIPE(),qi=TABS.findIndex(x=>x[0]=='quick');let n;if(T=='more')return null;if(T=='quick')n=dir>0?qi:qi-1;else n=SW.findIndex(x=>x[0]==T)+dir;return SW[n]?SW[n][0]:null}
 // Accent colours a tab uses (paycheck colour on the paycheck tabs, the tab's own colour elsewhere)
+// Text in a tab's color: its first Ink in light mode, that hue's Soft in dark mode (fills stay Ink in both)
+const SOFT={'#ca2c37':'#ff6b6b','#ac570d':'#ffa24a','#7a5a00':'#ffd43b','#007e2c':'#2fd36b','#1d68d3':'#4a9bff','#7b2ff0':'#a66bff'},inkTx=c=>document.documentElement.dataset.theme=='dark'?SOFT[c]||c:c;
 const tabCols=id=>['home','budget','cats','quick'].includes(id)?PCOL[K%PCOL.length]:(TC[id]||TC.home);
 // Render tab `id` into the off-screen peek layer (display only: not interactive)
 function mkPeek(id){let p=document.getElementById('peek');
  if(!p){p=document.createElement('div');p.id='peek';p.setAttribute('aria-hidden','true');p.inert=true;document.body.appendChild(p)}
  if(p.dataset.id==id)return p;const t=TABS.find(x=>x[0]==id),c=tabCols(id);
  p.dataset.id=id;p.style.top=document.querySelector('header.top').getBoundingClientRect().bottom+'px';
- p.style.setProperty('--pc',c[0]);p.style.setProperty('--pc2',c[1]);p.innerHTML=`<div class="view">${t[3]()}</div>`;return p}
+ p.style.setProperty('--pc',c[0]);p.style.setProperty('--pc2',c[1]);p.style.setProperty('--pt',inkTx(c[0]));p.innerHTML=`<div class="view">${t[3]()}</div>`;return p}
 const rmPeek=()=>{const p=document.getElementById('peek');if(p)p.remove()};
 (function(){let sx=0,sy=0,lx=0,lt=0,vx=0,ax=null,ok=false,busy=false;const W=()=>innerWidth,nav=()=>document.getElementById('nav');
  const mv=(el,x,tr)=>{el.style.transition=tr||'none';el.style.transform=`translate3d(${x}px,0,0)`};

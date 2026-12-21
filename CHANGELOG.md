@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.36.1 (2026-12-21)
+- Colors follow the new color bible rules: Home tiles are flat Ink with full white labels (were white at 85% on lighter shades, 2.66 to 3.67:1); the round Add button is flat green Ink (was 3.15:1).
+- Text in a paycheck's or tab's color uses a text tone, Ink in light mode and Soft in dark ("14 days to payday" and paycheck names were Ink on dark, about 3:1); the violet tag follows the same rule.
+- One shared two-tone focus ring replaces the browser default and the field glows, so it shows on every background.
+
 ## 0.36.0 (2026-12-20)
 - Big Minty keeps its green and lines up with the Big apps rainbow: the background is a soft green, the wordmark stays all green, and tabs, paychecks, cards, charts and tags use the shared Big apps colors.
 - Ticked boxes are graphite, the same "done" color in every Big app. Money left stays green.
