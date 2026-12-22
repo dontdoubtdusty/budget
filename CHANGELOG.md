@@ -1,5 +1,19 @@
 # Changelog
 
+## 0.40.0 (2026-12-21)
+- Opens faster on a weak signal: if the internet hasn't answered within 1.5 seconds, the app opens from the copy saved on your phone (it used to wait as long as the signal took). A newer version still shows up the next time it loads.
+- Opens to your last screen at once: the app shows how its start screen looked last time while it loads, then the real one replaces it. On a weak signal Big Minty's screen filled in at 1.6 seconds instead of 3.1.
+- **Savings goals with a date** on the Budget tab: give a goal a name, an amount and a "by" date. It counts Savings lines with the same name that you mark paid, and tells you how much to put aside each payday to get there in time.
+- **Search** on the Tags tab finds spending and paid bills in every paycheck, logged ones too, by name, tag or amount (type 12.50), with the total of what it found. Tap a result to open that paycheck.
+- **Running short warning** on Home: when the bills still to pay this paycheck add up to more than your accounts hold, it says which bill on which date leaves you short, and by how much.
+- **Price went up**: when you change a subscription to a higher price, its row and Home's subscriptions card show "Up $X" until you tap Got it. Lowering it back clears the mark.
+- **Welcome back** after a week or more away: if paydays went by without a paycheck added, one calm card lists them and offers "Start from today", which adds just the latest one.
+- **Download spending (CSV)** in Backup: everything you logged, as a spreadsheet file for Excel or Google Sheets.
+
+## 0.39.0 (2026-12-21)
+- Long-press the Big Minty icon on your phone for an **Add spending** shortcut: it opens straight to Add.
+- Opens a little faster: money amounts and dates are now formatted with one reusable formatter instead of building a new one each time (about 70 to 100 ms less work at start on a slower phone).
+
 ## 0.38.0 (2026-12-21)
 - A **Trends** card at the bottom of Home looks back over your last 6 paychecks. Each one shows what you spent of what came in, with a bar that turns red when you spent more than you got, plus your average and how much that leaves over.
 - Under it, each tag shows a small column per paycheck, oldest to newest, so you can see Groceries creep up or Fun calm down. Your top 8 tags get their own row; the rest share one called Other.

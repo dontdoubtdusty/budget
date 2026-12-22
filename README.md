@@ -34,6 +34,16 @@ spending, card charges and income quickly), Banks, Debt and Subs. The gear at th
 dark, automatic, or Day/Night, dark from 6pm to 6am), haptics, backups, logged paychecks and sync. Everything saves
 as you go.
 
+A few things to know about:
+
+- **Savings goals** (Budget tab): a name, an amount and a date. Savings lines with the same name that you mark paid count
+  toward it, and it says how much to set aside each payday to make it in time.
+- **Search** (Tags tab): find spending and paid bills in every paycheck by name, tag or amount.
+- **Running short** (Home): a warning when the bills still to pay add up to more than your accounts hold.
+- **Up $X** on a subscription: its price went up since last time. Tap it, then **Got it**.
+- **Welcome back**: after a week or more away, paydays you missed show on one card; **Start from today** adds the latest.
+- **Download spending (CSV)** in **Settings > Backup**: your spending as a spreadsheet file.
+
 To move your budget to another device or browser, use **Settings > Share backup** (or **Download backup**) there and
 **Import backup file** here, or sign in under **Settings > Sync across devices** on both.
 

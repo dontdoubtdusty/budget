@@ -1,0 +1,93 @@
+{
+ "budget-v1": {
+  "set": {
+   "pct": 81.5,
+   "welcome": 1,
+   "since": 1797907749045,
+   "subsLinked": 1,
+   "theme": "system"
+  },
+  "checks": [
+   {
+    "ded": [],
+    "date": "2026-12-21",
+    "rate": 0,
+    "hours": 80,
+    "net": 0,
+    "extra": 0,
+    "extraTx": [],
+    "prev": 0,
+    "adj": 0,
+    "items": [
+     {
+      "cat": "c9qjsrvb",
+      "paid": false,
+      "g": "Needs",
+      "n": "Groceries",
+      "a": 0
+     },
+     {
+      "cat": "cfsf9gay",
+      "paid": false,
+      "g": "Wants",
+      "n": "Fun money",
+      "a": 0
+     }
+    ],
+    "cats": [
+     {
+      "id": "c9qjsrvb",
+      "n": "Groceries",
+      "b": 0,
+      "g": "Needs",
+      "tx": []
+     },
+     {
+      "id": "cfsf9gay",
+      "n": "Fun money",
+      "b": 0,
+      "g": "Wants",
+      "tx": []
+     }
+    ]
+   }
+  ],
+  "acc": [
+   {
+    "n": "Checking",
+    "tx": [],
+    "arch": []
+   }
+  ],
+  "cards": [],
+  "loans": [],
+  "subs": [
+   {
+    "id": "ssub1",
+    "n": "Streaming",
+    "a": 17.99,
+    "pa": 15.49,
+    "pd": "2026-12-15",
+    "last": "2026-12-15",
+    "f": "Monthly"
+   },
+   {
+    "id": "ssub2",
+    "n": "Phone",
+    "a": 45,
+    "last": "2026-12-01",
+    "f": "Monthly"
+   }
+  ],
+  "logs": [],
+  "goals": [
+   {
+    "id": "ogoal1",
+    "n": "Emergency fund",
+    "amt": 1200,
+    "by": "2027-06-21"
+   }
+  ],
+  "v": 8
+ }
+}
