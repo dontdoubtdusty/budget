@@ -2,7 +2,6 @@
 
 ## Open reminders
 - [S] Phone-test the Small pieces, 0.40.0 (board, Needs testing); update the app on every synced device (data v8).
-- [S] Phone-test the Connie fixes (board, Needs testing): step 3 done and pushed 2026-12-21.
 - Phone icon: update requested 2026-12-20 but not installed; it should update the next time the app is opened.
 
 ## Sessions
@@ -16,4 +15,5 @@
 | 6 | 2026-12-21 | 0.36.1 | Leaders comparison (all five pillars, speed, coding tricks) covered this app; Catch Up App Upgrade Plan card added to its board with its lines. No app code changed. | Owner decides the rest of the plan's lines (root claude/kit/mobile/catch-up-app-upgrade-plan.md); build approved ones heaviest first after the Connie fixes. |
 | 7 | 2026-12-21 | 0.37.0 | Connie step 3, 0.37.0: darker chips, tags, badge, greeting and Delete; Over by words on 50/30/20; arrow-key reorder on drag handles; 48 px targets; named fields; Enter adds in quick add; focus kept on redraw; 12 px text. Committed and pushed. | Owner tests the Connie fixes card on the phone (Needs testing); then the Catch Up plan decision rounds |
 | 8 | 2026-12-21 | 0.40.0 | 0.40.0 live: savings goals, search, running short, price rise, Welcome back, spending CSV, weak-signal opening, snapshot (Catch Up S1-S4, S8-S11). Tiny batch 4 (0.39.0) pushed with it. | Test on the phone (board's Needs testing card); then the next plan or a rest. |
+| 9 | 2026-12-22 | 0.40.1 | Test scripts that start Edge now delete the throwaway browser profile on exit, with retries (leftovers had filled C:). Ran after the change: pass, nothing left behind. Pushed (f10b338); no app change. | Nothing from this. |
 | 6 | 2026-12-21 | 0.36.1 | Connie color fixes 0.36.1: Ink tiles, text tones, shared focus ring. a11y-check 2 text left (Delete links, own card), 1 focus (paycheck date, the browser's mark the tool can't measure); was 8 text, 6 focus. |
