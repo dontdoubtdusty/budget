@@ -1,7 +1,7 @@
 # Session log
 
 ## Open reminders
-- [S] Phone-test the Small pieces, 0.40.0 (board, Needs testing); update the app on every synced device (data v8).
+- [S] Test sync on two devices (board, Needs testing). The other phone checks passed (owner, 2026-12-24).
 - Phone icon: update requested 2026-12-20 but not installed; it should update the next time the app is opened.
 
 ## Sessions
