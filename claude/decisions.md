@@ -5,3 +5,4 @@
 2026-12-15 Decided: $ signs. Entry rows (items, SUB/DEBT lines, extra income, deductions, transactions) show plain amounts; the Paycheck card (its typed boxes too), card headers, sub-totals ("Target", "Pre-tax"), hints and summaries keep the $. Same in the saved paycheck viewer.
 2026-12-15 Decided: drag handles need a 350 ms press and hold on touch (mouse is instant); the owner kept moving rows by accident. Same in every Big app with drag handles.
 2026-12-17 Decided: the Still to pay list in the saved paycheck viewer shows plain amounts (no $), like other entry rows. "sure why not". Keeps the viewer consistent with the 2026-12-15 $ rule.
+2026-12-26 Decided: Banks does not say Deposit. "just the word 'deposit' doesn't fit". Claude picked Money in / Money out as the replacement; entries already saved keep their words.

@@ -166,7 +166,12 @@ nav button.qab b{font:600 28px/.9 var(--fd)}nav button.qab span{font-size:12px;f
 
 /* ===== Accounts ===== */
 .asum .big{display:block;font:600 38px/1.1 var(--fd);margin:2px 0 4px}
-.aedit{padding:2px 0 12px}
+.aedit{padding:2px 0 12px}.aedit>.sec{margin-top:18px}
+/* Banks: money in / out share the width, and each history row puts its date under the description so neither gets cut off */
+.inout{margin-top:8px}.inout button{flex:1}
+.hist .row{display:grid;grid-template:"h t a x" "h d a x" / auto minmax(0,1fr) auto auto;gap:0 6px;margin:0}.hist .row+.row{border-top:1px solid var(--bd)}
+.hist .dh{grid-area:h;margin-left:-14px}.hist input[type=text]{grid-area:t;font-weight:600;text-overflow:ellipsis}.hist .dt{grid-area:d;justify-self:start;justify-content:flex-start;width:auto;padding:0 6px;margin-top:-16px;font-size:13px;color:var(--mu)}.hist input.a{grid-area:a;width:84px}.hist button.x{grid-area:x}
+@media(max-width:380px){.hist .row{grid-template-areas:"h t t x" "h d a x"}.hist input.a{margin-top:-16px}}
 .dchip.up{background:color-mix(in srgb,#00a83a 14%,transparent);color:#006524}.dchip.down{background:color-mix(in srgb,var(--neg) 14%,transparent);color:var(--negt)}
 :root[data-theme="dark"] .dchip.up{color:#2fd36b}
 
@@ -228,7 +233,7 @@ label.dt{min-height:48px}
 .tsp i{flex:1;background:var(--ac);border-radius:4px 4px 0 0}
 .goal+.goal{border-top:1px solid var(--bd);padding-top:10px;margin-top:6px}.pup{display:inline-block;margin-top:3px;max-width:100%;overflow:hidden;text-overflow:ellipsis}
 #srch{width:100%}
-</style></head><body><header class="top"><span class="tt"><svg class="logo" viewBox="0 0 32 32" width="26" height="26" aria-hidden="true"><circle cx="16" cy="16" r="15" fill="#00a83a"/><circle cx="16" cy="16" r="12.2" fill="#dcf8e5"/><circle cx="16" cy="16" r="10.6" fill="#2fd36b"/><path d="M16 6v20M6 16h20M8.6 8.6l14.8 14.8M23.4 8.6 8.6 23.4" stroke="#dcf8e5" stroke-width="1.7" stroke-linecap="round"/><circle cx="16" cy="16" r="2.2" fill="#dcf8e5"/></svg><span><span class="jz">Big Minty</span> Finances <span class="ver">v0.40.2</span></span></span><button id="gear" class="gear" aria-label="Settings" data-a="gear"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.820l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.830-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg></button></header><div class="vclip"><main id="app" class="view"></main></div><nav id="nav"></nav><div id="toast" role="status" aria-live="polite"></div><div id="dlg" hidden></div>
+</style></head><body><header class="top"><span class="tt"><svg class="logo" viewBox="0 0 32 32" width="26" height="26" aria-hidden="true"><circle cx="16" cy="16" r="15" fill="#00a83a"/><circle cx="16" cy="16" r="12.2" fill="#dcf8e5"/><circle cx="16" cy="16" r="10.6" fill="#2fd36b"/><path d="M16 6v20M6 16h20M8.6 8.6l14.8 14.8M23.4 8.6 8.6 23.4" stroke="#dcf8e5" stroke-width="1.7" stroke-linecap="round"/><circle cx="16" cy="16" r="2.2" fill="#dcf8e5"/></svg><span><span class="jz">Big Minty</span> Finances <span class="ver">v0.40.3</span></span></span><button id="gear" class="gear" aria-label="Settings" data-a="gear"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.820l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.830-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg></button></header><div class="vclip"><main id="app" class="view"></main></div><nav id="nav"></nav><div id="toast" role="status" aria-live="polite"></div><div id="dlg" hidden></div>
 <script>/* Shows the start screen as it looked last time at once, before the app's code has loaded (saved by Guard.snap); the app's first draw replaces it */(function(){try{var q=JSON.parse(localStorage.getItem('budget-v1-snap')),d=document.documentElement,v=document.querySelector('.ver');if(q&&v&&q.v==v.textContent){if(q.t)d.dataset.theme=q.t;if(q.s)d.setAttribute('style',q.s);document.body.className=q.b||'';for(var i in q.h){var n=document.getElementById(i);if(n)n.innerHTML=q.h[i]}}}catch(e){}})()</script>
 <script src="feedback.js"></script>
 <script src="sync.js"></script>
@@ -448,6 +453,9 @@ const txRow=(lp,j,drag)=>`<div class="row ed"${drag?` data-dl="${lp}" data-di="$
 // A new-transaction form row; fields get ids <pre>d, <pre>t, <pre>a (read back by readTx)
 const txForm=(pre,ph,st='')=>`<div class="row" ${st}>${DT(tdy(),`id="${pre}d"`)}<input id="${pre}t" type="text" placeholder="${ph}"><input id="${pre}a" type="number" step="0.01" inputmode="decimal" data-m="1" class="a" placeholder="0.00"></div>`;
 function readTx(pre){const g=x=>document.getElementById(pre+x),a=parseFloat(g('a').value);return a?{d:g('d').value||tdy(),t:g('t').value,a}:null}
+// Redraw the Add screen without losing what is typed: carries the date, description and amount over to the form shown next
+function keepTyped(fn){const box=()=>{const p=['q','qk','qi'].find(p=>document.getElementById(p+'a'));return p?['d','t','a'].map(x=>document.getElementById(p+x)):null};
+ const was=box()?.map(x=>x.value);fn();const now=box();if(!was||!now)return;now.forEach((x,i)=>x.value=was[i]);now[0].previousElementSibling.textContent=sd(was[0])}
 // Read a txForm and push it onto a list. o: {sign: force +/-, t: default description, fl: x=>flash text, then: ()=>after}
 function addTx(pre,list,o={}){const x=readTx(pre);if(!x)return;if(o.sign)x.a=o.sign*Math.abs(x.a);if(!x.t&&o.t)x.t=o.t;list.push(x);o.then&&o.then();FL=o.fl?o.fl(x):'';save();R();FL=''}
 
@@ -633,12 +641,12 @@ const monthStart=()=>tdy().slice(0,8)+'01';
 const accDelta=(a,from)=>sum(a.tx.filter(t=>(t.d||'')>=from&&!/^initial/i.test(t.t||'')),t=>num(t.a));
 function accRow(a,i){const p='acc.'+i,bal=accTot(a),dm=accDelta(a,monthStart()),last=a.tx.reduce((m,t)=>(t.d||'')>m?t.d:m,''),n=a.tx.length;
  return `<details class="subrow" ${O['acc'+i]?'open':''} data-o="acc${i}"><summary><span class="sbadge" style="background:${accCol(i)}">${esc((a.n||'?').trim().charAt(0).toUpperCase()||'?')}</span>
- <span class="snm"><b>${esc(a.n||'New account')}</b><span class="mu">${n} transaction${n==1?'':'s'}${last?' · last '+fd(last):''}</span></span>
- <span class="sright">${N(bal,cl(bal))}${Math.round(dm*100)?`<span class="dchip ${dm>0?'up':'down'}">${dm>0?'+':'−'}${$$(Math.abs(dm))} this mo</span>`:''}</span></summary>
- <div class="aedit">${txForm('at'+i,'What was it?')}<div class="row"><button data-a="addAT" data-i="${i}" data-s="1">Deposit</button><button class="g bd" data-a="addAT" data-i="${i}" data-s="-1">Withdraw</button></div>
- <div class="sec" style="margin-top:12px">History</div>${n?a.tx.map((t,j)=>txRow(p+'.tx',j,1)).join(''):'<div class="mu">No transactions yet.</div>'}
+ <span class="snm"><b>${esc(a.n||'New account')}</b><span class="mu">${last?'Last '+fd(last):n?'No dates yet':'Nothing yet'}</span></span>
+ <span class="sright">${N(bal,cl(bal))}${Math.round(dm*100)?`<span class="dchip ${dm>0?'up':'down'}">${dm>0?'+':'−'}${$$(Math.abs(dm))} in ${MO[+tdy().slice(5,7)-1]}</span>`:''}</span></summary>
+ <div class="aedit">${txForm('at'+i,'What was it?')}<div class="row inout"><button data-a="addAT" data-i="${i}" data-s="1">Money in</button><button class="g bd" data-a="addAT" data-i="${i}" data-s="-1">Money out</button></div>
+ <div class="sec">History${n?' · '+n:''}</div>${n?`<div class="hist">${a.tx.map((t,j)=>txRow(p+'.tx',j,1)).join('')}</div>`:'<div class="mu">Nothing here yet. Add what is in the account now as Money in.</div>'}
  ${(a.arch||[]).length?`<details style="margin-top:8px" ${O['arc'+i]?'open':''} data-o="arc${i}"><summary class="mu">Archived history · ${a.arch.length}</summary>${a.arch.map(t=>`<div class="ln"><span>${fd(t.d)}${t.t?' · '+esc(t.t):''}</span><b>${$$(num(t.a))}</b></div>`).join('')}</details>`:''}
- <div class="sec" style="margin-top:12px">Account</div><div class="row"><span class="mu" style="width:60px">Name</span>${I(p+'.n')}</div>${canResetAcc(a)?`<div class="row"><button class="g bd" data-a="resetAcc" data-i="${i}">Reset history</button></div>`:''}${X('acc',i,'Delete account')}</div></details>`}
+ <div class="sec">Account settings</div><div class="row"><span class="mu" style="width:60px">Name</span>${I(p+'.n')}</div>${canResetAcc(a)?`<div class="row" style="margin-top:8px"><button class="g bd" data-a="resetAcc" data-i="${i}">Reset history</button></div>`:''}${X('acc',i,'Delete account')}</div></details>`}
 // Split a transaction list into the latest one (by date; the later entry on a tie) and the rest, so a reset keeps your place
 function splitLast(tx){let k=0;tx.forEach((t,j)=>{if((t.d||'')>=(tx[k].d||''))k=j});return [tx.filter((t,j)=>j!=k),tx[k]]}
 // A bank can be reset when something besides its latest transaction and one "Initial balance" would go to the archive
@@ -652,13 +660,13 @@ function resetAcc(i){const a=S.acc[i];if(!a||!canResetAcc(a))return;const old=a.
  toast('Done. Archived '+rest.length+' transaction'+(rest.length==1?'':'s'),()=>{a.tx=old;a.arch=arch;save();R()})}
 function vAcc(){const tot=sum(S.acc,accTot),ms=monthStart(),dm=sum(S.acc,a=>accDelta(a,ms)),owed=sum(S.cards,cOwed),net=tot-owed;
  const parts=S.acc.map((a,i)=>[a,i,accTot(a)]).filter(x=>x[2]>0.005).sort((x,y)=>y[2]-x[2]),pos=sum(parts,x=>x[2]);
- const chg=Math.round(dm*100)?`<span class="${dm>0?'pos':'neg'} b">${ARR(dm>0)} ${$$(Math.abs(dm))}</span> since ${fd(ms)}`:`No change since ${fd(ms)}`;
+ const chg=Math.round(dm*100)?`<span class="${dm>0?'pos':'neg'} b">${ARR(dm>0)} ${$$(Math.abs(dm))}</span> this month`:'No change this month';
  return `<div class="card wide asum"><div class="sec">Total in accounts</div>${N(tot,'big '+cl(tot))}<div class="mu">${chg}</div>
  ${parts.length?`<div class="sbar" style="margin-top:14px">${parts.map(([a,i,v])=>`<i style="flex:${v.toFixed(2)};background:${accCol(i)}" title="${esc(a.n)}: ${$$(v)}"></i>`).join('')}</div>
  <div class="lg" style="margin-top:8px">${parts.map(([a,i,v])=>`<div><span><i style="background:${accCol(i)}"></i>${esc(a.n)}</span><span>${$$(v)} · ${Math.round(v/pos*100)}%</span></div>`).join('')}</div>`:''}
  <div class="bp" style="margin:14px 0 0"><div><span class="mu">Card debt</span>${N(owed)}</div><div><span class="mu">After card debt</span>${N(net,cl(net))}</div></div></div>`
  +`<div class="card wide sgrp"><div class="sec">Accounts · ${S.acc.length}</div>${S.acc.length?S.acc.map(accRow).join(''):'<p class="mu">No accounts yet. Add one below.</p>'}</div>`
- +`<div class="card wide"><div class="row"><input id="an" type="text" placeholder="New account name"><button data-a="addAcc" style="white-space:nowrap">+ Add</button></div></div>`}
+ +`<div class="card wide"><div class="row"><input id="an" type="text" placeholder="Account name" aria-label="New account name"><button data-a="addAcc" style="white-space:nowrap;flex:none">Add account</button></div></div>`}
 
 // ---- Debt ----
 function ccCard(c,i){const p='cards.'+i,ow=cOwed(c),av=cAvail(c),L=num(c.limit),f=L>0?av/L:0,w=Math.max(0,Math.min(100,f*100)),col=f>0.5?'#2fd36b':f>0.2?'#ffd43b':'#ff6b6b',g=CCG[(c.col!=null?c.col:i)%CCG.length],cur=(c.col!=null?c.col:i)%CCG.length;
@@ -794,7 +802,7 @@ function importFile(inp){const f=inp.files&&inp.files[0];if(!f)return;const r=ne
 const ACT={
  // navigation
  tab:d=>goTab(d.id), gear:()=>goTab(T=='more'?'home':'more'),
- chk:d=>{K=+d.k;QC=0;R()}, next:nextCheck, delChk:delCheck,
+ chk:d=>keepTyped(()=>{K=+d.k;QC=0;R()}), next:nextCheck, delChk:delCheck,
  dlgBtn:d=>{const f=DLG&&DLG.b[+d.i];closeDlg();f&&f()},
  openLog:d=>{LV=d.id;R();scrollTo(0,0)}, logBack:()=>{LV=null;R();scrollTo(0,0)}, delLog:d=>delLog(d.id),
  // generic rows
@@ -804,7 +812,7 @@ const ACT={
  addCat:()=>add(cp()+'.cats',{id:uid('c'),n:'New category',b:0,g:'Wants',tx:[]}),
  addAcc:()=>{O['acc'+S.acc.length]=1;add('acc',{n:document.getElementById('an').value.trim()||'New account',tx:[],arch:[]})},
  resetAcc:d=>askReset(+d.i), resetCard:d=>askResetCard(+d.i),
- addAT:d=>{const i=+d.i,s=+d.s;addTx('at'+i,S.acc[i].tx,{sign:s,t:s<0?'Withdrawal':'Deposit',then:()=>O['acc'+i]=1})},
+ addAT:d=>{const i=+d.i,s=+d.s;addTx('at'+i,S.acc[i].tx,{sign:s,t:s<0?'Money out':'Money in',then:()=>O['acc'+i]=1})},
  addAccTx:d=>add(`acc.${d.i}.tx`,{d:tdy(),t:'',a:0}),
  addCard:()=>add('cards',{n:'New card',limit:0,bal:0,tx:[],arch:[]}),
  addLoan:()=>add('loans',{id:uid('l'),n:'New loan',orig:0,amt:0,f:'Monthly',pays:[]}),
@@ -826,7 +834,7 @@ const ACT={
  addQK:d=>{const c=S.cards[QK],s=+d.s;addTx('qk',c.tx,{sign:s,t:s<0?'Payment':'',fl:x=>(s<0?'Paid '+$$(-x.a)+' toward ':'Charged '+$$(x.a)+' to ')+c.n})},
  addCT:d=>{const i=+d.i,s=+d.s;addTx('cc'+i,S.cards[i].tx,{sign:s,t:s<0?'Payment':'',then:()=>O['cc'+i]=1})},
  // quick add selectors
- qm:d=>{QM=d.m;R()}, qc:(d,el)=>{QC=+el.value;if(T=='quick')R()}, qk:(d,el)=>{QK=+el.value;R()},
+ qm:d=>keepTyped(()=>{QM=d.m;R()}), qc:(d,el)=>{QC=+el.value;if(T=='quick')keepTyped(R)}, qk:(d,el)=>keepTyped(()=>{QK=+el.value;R()}),
  // settings
  share:shareData, export:exportData, pickFile:()=>document.getElementById('bkf').click(),
  importFile:(d,el)=>importFile(el),

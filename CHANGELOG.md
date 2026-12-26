@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.40.3 (2026-12-26)
+- On the Add screen, picking a different category, card or paycheck, or switching between Category, Credit card and Income, no longer clears what you already typed.
+- Banks tab tidied up: the buttons now say **Money in** and **Money out**, instead of Deposit and Withdraw.
+- In an account's history the date sits under the description, so descriptions no longer get cut off (on small phones they were missing altogether).
+- Account rows show the last date in full, and the Add account button fits its text.
+
 ## 0.40.2 (2026-12-23)
 - The app's fonts now come with it instead of from Google, so it looks the same with no connection.
 
